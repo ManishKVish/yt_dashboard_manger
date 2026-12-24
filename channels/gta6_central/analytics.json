@@ -1,0 +1,289 @@
+{
+  "channel": "gta6_central",
+  "fetched_at": "2026-12-23T20:34:23.006311Z",
+  "window_days": 28,
+  "videos": {
+    "lH4h5tGfAf0": {
+      "views": 18,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 8,
+      "averageViewPercentage": 90.76,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "Pvs5NHgPyoc": {
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 6,
+      "averageViewPercentage": 51.46000000000001,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "VySC90kc1KE": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 17,
+      "averageViewPercentage": 148.33,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "eE5eP7A0We0": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "nJCIv_t-qEE": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "xEK7kpPS1iI": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 51.43,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "62-2xzWEQfI": {
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "q_o7EIa81Yg": {
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    }
+  },
+  "meta": {
+    "source": "graph-v21",
+    "as_of": "2026-12-23T20:34:49.017329Z",
+    "window_days": 28,
+    "items": {
+      "gta6_mrbeast_fresh_02_cop_test": {
+        "title": "MrBeast Tested GTA 6 Police AI For 1 Hour?! 🚨😱 #Shorts",
+        "published_at": "2026-12-09T09:40:56.484914Z",
+        "cta": {
+          "instagram": false,
+          "facebook": false
+        },
+        "instagram": {
+          "id": "18135373375872231",
+          "as_of": "2026-12-23T20:34:39.088484Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "views": 137
+        },
+        "facebook": {
+          "id": "1820200172959570",
+          "as_of": "2026-12-23T20:34:40.376151Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_ishowspeed_gameplay": {
+        "title": "IShowSpeed Plays GTA 6 Gameplay For The First Time! 😱🔥 #Shorts",
+        "published_at": "2026-12-09T06:11:01.555674Z",
+        "cta": {
+          "instagram": false,
+          "facebook": false
+        },
+        "facebook": {
+          "id": "1718076726510092",
+          "as_of": "2026-12-23T20:34:41.381276Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_gta6_florida_man_faaa": {
+        "title": "Florida Man Chaos in GTA 6! 🐊💀 #Shorts",
+        "published_at": "2026-12-05T09:27:01.133935Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "facebook": {
+          "id": "2708439989587503",
+          "as_of": "2026-12-23T20:34:42.460037Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_gta6_cop_chase_bruh": {
+        "title": "GTA 6 5-Star Cops Have Zero Chill! 🚔💀 #Shorts",
+        "published_at": "2026-12-03T16:35:23.097808Z",
+        "cta": {
+          "instagram": false,
+          "facebook": false
+        },
+        "facebook": {
+          "id": "1204582735463896",
+          "as_of": "2026-12-23T20:34:43.642782Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_gta6_motorcycle_karma_faaa": {
+        "title": "GTA 6 Bike Chase Instant Karma! 🏍️💀 #Shorts",
+        "published_at": "2026-12-02T11:02:34.582369Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "facebook": {
+          "id": "29748713344758137",
+          "as_of": "2026-12-23T20:34:44.752635Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_gta6_text_drive_wasted": {
+        "title": "Don't Text and Drive at 120 MPH in GTA 6 💀 #Shorts",
+        "published_at": "2026-12-01T18:53:09.021771Z",
+        "cta": {
+          "instagram": false,
+          "facebook": false
+        },
+        "facebook": {
+          "id": "1707898734269293",
+          "as_of": "2026-12-23T20:34:45.856363Z",
+          "post_video_followers": 0
+        }
+      },
+      "gta6_gta6_basketball_bonk": {
+        "title": "GTA 6 Basketball Physics Are Broken 😂🏀 #Shorts",
+        "published_at": "2026-12-01T18:50:53.674305Z",
+        "cta": {
+          "instagram": true,
+          "facebook": false
+        },
+        "facebook": {
+          "id": "1496413932642444",
+          "as_of": "2026-12-23T20:34:47.248245Z",
+          "post_video_followers": 0
+        }
+      }
+    },
+    "follows": {
+      "instagram": {
+        "metric": "follows_and_unfollows",
+        "values": {},
+        "since": 1795638877,
+        "as_of": "2026-12-23T20:34:48.245117Z"
+      },
+      "facebook": {
+        "metric": "page_daily_follows_unique",
+        "days": {
+          "2026-11-27": 20,
+          "2026-11-28": 23,
+          "2026-11-29": 23,
+          "2026-11-30": 21,
+          "2026-12-01": 21,
+          "2026-12-02": 21,
+          "2026-12-03": 23,
+          "2026-12-04": 23,
+          "2026-12-05": 23,
+          "2026-12-06": 24,
+          "2026-12-07": 24,
+          "2026-12-08": 24,
+          "2026-12-09": 24,
+          "2026-12-10": 24,
+          "2026-12-11": 24,
+          "2026-12-12": 23,
+          "2026-12-13": 23,
+          "2026-12-14": 22,
+          "2026-12-15": 22,
+          "2026-12-16": 21,
+          "2026-12-17": 21,
+          "2026-12-18": 21,
+          "2026-12-19": 21,
+          "2026-12-20": 21,
+          "2026-12-21": 21,
+          "2026-12-22": 22,
+          "2026-12-23": 22,
+          "2026-12-24": 22
+        },
+        "total_follows": 22,
+        "since": 1795638877,
+        "as_of": "2026-12-23T20:34:49.017329Z"
+      }
+    },
+    "summary": {
+      "as_of": "2026-12-23T20:34:49.017329Z",
+      "items": 8,
+      "instagram": {
+        "items": 1,
+        "saved": 0,
+        "shares": 0,
+        "views": 137,
+        "avg_saved": 0.0,
+        "avg_shares": 0.0
+      },
+      "facebook": {
+        "items": 7,
+        "follows": 0,
+        "shares_and_comments": 0,
+        "avg_follows": 0.0,
+        "avg_shares_and_comments": 0.0
+      },
+      "split_by_ask": {
+        "with_ask": {
+          "instagram": {
+            "items": 0,
+            "avg_saved": null,
+            "avg_shares": null,
+            "avg_views": null
+          },
+          "facebook": {
+            "items": 2,
+            "avg_follows": 0.0,
+            "avg_shares_and_comments": 0.0
+          }
+        },
+        "no_ask": {
+          "instagram": {
+            "items": 1,
+            "avg_saved": 0.0,
+            "avg_shares": 0.0,
+            "avg_views": 137.0
+          },
+          "facebook": {
+            "items": 5,
+            "avg_follows": 0.0,
+            "avg_shares_and_comments": 0.0
+          }
+        }
+      }
+    },
+    "notes": [
+      "Instagram reports no follows per Reel; the account figure is in meta.follows.",
+      "Facebook has no saves metric, and its per-Reel share count comes bundled with comments in post_video_social_actions.",
+      "Meta insights can lag by up to 48 hours, so a fresh item can report nothing."
+    ]
+  }
+}

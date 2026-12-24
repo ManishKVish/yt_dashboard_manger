@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "rules": {
+    "length": "45 characters or less. A title card must be read in 0.5 seconds.",
+    "place": "Burn the hook as text on screen for the first 2 seconds. Use the same words on the cover image (cover_hook).",
+    "repeat": "Repeat the hook in the first line of the caption and in the video title. Same words build recognition.",
+    "one": "One idea per hook. No second clause, no question and fact in the same line.",
+    "test": "Change one part per week and compare. A hook is only better when the numbers say so.",
+    "open": "This file is a starting point, not proof. The measured winners go at the top of each list once post_archive.py has numbers."
+  },
+  "channels": {
+    "tinytunes": {
+      "viewer": "A parent, watching with a child aged 2 to 5.",
+      "promise": "A calm, safe, learning moment. The parent must see the value in the first second.",
+      "formulas": [
+        {"name": "Magic letter", "template": "MAGIC LETTER {LETTER}!", "why": "A known format. The child looks for the letter on screen."},
+        {"name": "Count with me", "template": "COUNT {N} {THINGS}!", "why": "Gives the child a job in the first second."},
+        {"name": "Sound first", "template": "{ANIMAL} SAYS {SOUND}!", "why": "Sound grabs a small child faster than words."},
+        {"name": "Parent payoff", "template": "5 QUIET MINUTES", "why": "Talks to the parent, who chooses the video."},
+        {"name": "Colour hunt", "template": "FIND THE {COLOUR}!", "why": "Turns watching into a game."}
+      ],
+      "avoid": ["Long song titles in the first line", "Two questions in one hook", "Words a 3-year-old cannot say"]
+    },
+    "sharper_daily": {
+      "viewer": "An adult who likes puzzles, tests and quick facts.",
+      "promise": "A question the viewer cannot answer at once. That gap makes them stay.",
+      "formulas": [
+        {"name": "Challenge", "template": "99% FAIL THIS!", "why": "A hard claim invites a try."},
+        {"name": "POV question", "template": "WHICH PERSON SEES THIS VIEW?", "why": "Puts the viewer inside the scene."},
+        {"name": "Odd one out", "template": "ONE OF THESE IS WRONG", "why": "A small puzzle with a clear end."},
+        {"name": "Number gap", "template": "{N} SECONDS. GO.", "why": "A time limit adds pressure."},
+        {"name": "Reveal", "template": "ONLY 1% GET IT RIGHT", "why": "Works when the answer is not obvious."}
+      ],
+      "avoid": ["A hook that gives the answer", "More than 4 words on the card", "The same 99% line on every post"]
+    },
+    "gta6_central": {
+      "viewer": "A GTA fan who wants news, leaks or a funny moment.",
+      "promise": "Something new or surprising about GTA 6.",
+      "formulas": [
+        {"name": "News shock", "template": "GTA 6 JUST CHANGED", "why": "News value in 3 words."},
+        {"name": "Character moment", "template": "FLORIDA MAN IN GTA 6", "why": "A known meme plus the game."},
+        {"name": "Compare", "template": "GTA 5 vs GTA 6", "why": "A direct comparison is easy to judge."},
+        {"name": "Countdown", "template": "{N} DAYS LEFT", "why": "A date makes the viewer act now."},
+        {"name": "Proof", "template": "ROCKSTAR CONFIRMED IT", "why": "A source claim, only when the source is real."}
+      ],
+      "avoid": ["A rumour written as fact", "A hook with no link to the clip", "ALL CAPS on every word of the title"]
+    },
+    "mansi_wanders": {
+      "viewer": "An Indian traveller who likes places, light and mood.",
+      "promise": "A place that looks different from the usual tourist photo.",
+      "formulas": [
+        {"name": "Time and place", "template": "SUBAH 4 BAJE KI VARANASI", "why": "A time gives a reason to watch."},
+        {"name": "Hidden view", "template": "{PLACE} KA HIDDEN VIEW", "why": "A secret is a strong reason to stay."},
+        {"name": "Contrast", "template": "DOPAHAR vs BLUE HOUR", "why": "The same place, two moods."},
+        {"name": "Cost", "template": "{PLACE} IN ₹500", "why": "A budget answer is useful and saves the viewer money."},
+        {"name": "Local line", "template": "{LOCAL PHRASE}", "why": "The mother tongue builds trust with the viewer."}
+      ],
+      "avoid": ["English-only words for a Hindi audience", "A hook that names no place", "A date that is already past"]
+    }
+  }
+}

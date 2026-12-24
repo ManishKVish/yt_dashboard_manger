@@ -1,0 +1,32 @@
+Project: C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator
+
+After 13:30 IST (once YouTube daily quota has reset), post 1 video per channel and verify every part of the system end-to-end. Write your full report to freebuff_bridge\LAST_RESULT.md.
+
+1. PRE-FLIGHT CHECK:
+   - Verify real time is after 13:30 IST and `youtube_quota.can_upload()` is True (0 of 6 uploads used for the new Pacific day).
+   - If real time is STILL before 13:30 IST (`can_upload()` is False), STOP before step 2, record the pre-flight check in `freebuff_bridge\LAST_RESULT.md`, and do NOT force any YouTube upload.
+   - Check http://127.0.0.1:5050/api/logins/status and /api/autopilot/status: confirm all 4 channels show `yt.ok=true`, `meta.ok=true`, `missing=[]`, `no_post=[]`, and 0 paused channels.
+
+2. POST 1 VIDEO PER CHANNEL (USING SHARED PUBLISH LOCK):
+   - Post the next #1 SCHEDULED item for each channel that has queued items:
+     * `tinytunes` (YouTube + Facebook) — verify `madeForKids=True`
+     * `sharper_daily` (`race_40s_03_canyon_gt3`, YouTube + Facebook + Instagram + Telegram) — verify `madeForKids=False`
+     * `gta6_central` (YouTube + Facebook) — verify `madeForKids=False`
+     * `mansi_wanders` — check queue; if 0 SCHEDULED, log skipped cleanly (do not generate).
+   - Use the standard pipeline/autopilot path (no duplicate uploads).
+
+3. VERIFY EVERY LAYER AFTER POSTING:
+   - Live URLs: Record exact YouTube, Facebook, Instagram, Telegram, and Google Drive links for every posted video.
+   - First Comments: Verify first comments posted on YouTube, Facebook, and Instagram (and 6h pinned answer scheduled where applicable).
+   - Thumbnails (B1): Report whether YouTube custom thumbnail upload succeeded or returned 403 on each channel (especially `gta6_central`).
+   - Reliability DB (B50): Query `state/reliability.db` (`publishing_jobs`) and confirm real `PUBLISHED` rows were written for each platform.
+   - Temp Cleanup (B16): Confirm 0 leftover `*_3plat_cover.mp4` files remain in `output/`.
+   - Error Budget & Logs: Confirm `channel_error_budget.json` stays at `0` failures and `logs/autopilot_service.log` / hub status have no silent errors.
+
+4. REFRESH ANALYTICS & MATRIX:
+   - Run `yt_analytics.py`, `yt_reach.py`, `meta_insights.py`, `python -m growth_os.analytics --snapshot`, and `python -m growth_os.performance`.
+   - Report updated queue runways, fresh view/insight counts, any CTR data, and experiment arm progress.
+
+5. FINAL HEALTH CHECK:
+   - Run `py_compile`, `python -m unittest discover -s tests`, and `python freebuff_bridge\monitor_and_decide.py`.
+   - Summarize everything clearly in `freebuff_bridge\LAST_RESULT.md` (what passed, any 403/browser-only gaps, and exact live URLs).

@@ -1,0 +1,101 @@
+{
+  "at": "2026-12-07T06:35:45.560742+00:00",
+  "results": [
+    {
+      "check": "hub",
+      "status": "PASS",
+      "detail": "PID 8164, running code at least as new as disk",
+      "pid": 8164
+    },
+    {
+      "check": "meta/gta6_central",
+      "status": "FAIL",
+      "detail": "expires in 0.0 days \u2014 refresh now"
+    },
+    {
+      "check": "meta/mansi_wanders",
+      "status": "FAIL",
+      "detail": "expires in 0.0 days \u2014 refresh now"
+    },
+    {
+      "check": "meta/sharper_daily",
+      "status": "FAIL",
+      "detail": "expires in 0.0 days \u2014 refresh now"
+    },
+    {
+      "check": "meta/tinytunes",
+      "status": "FAIL",
+      "detail": "expires in 0.0 days \u2014 refresh now"
+    },
+    {
+      "check": "google/gta6_central",
+      "status": "PASS",
+      "detail": "refresh_token present, 2 scope(s), access token expiry 2026-12-05T12:58:47.076919Z [no yt-analytics.readonly -> analytics ingest needs re-consent]"
+    },
+    {
+      "check": "google/mansi_wanders",
+      "status": "PASS",
+      "detail": "refresh_token present, 2 scope(s), access token expiry 2026-12-04T13:42:03.656834Z [no yt-analytics.readonly -> analytics ingest needs re-consent]"
+    },
+    {
+      "check": "google/sharper_daily",
+      "status": "PASS",
+      "detail": "refresh_token present, 2 scope(s), access token expiry 2026-12-05T12:59:48.346864Z [no yt-analytics.readonly -> analytics ingest needs re-consent]"
+    },
+    {
+      "check": "google/tinytunes",
+      "status": "PASS",
+      "detail": "refresh_token present, 2 scope(s), access token expiry 2026-12-06T12:00:59.311071Z [no yt-analytics.readonly -> analytics ingest needs re-consent]"
+    },
+    {
+      "check": "queue/tinytunes",
+      "status": "PASS",
+      "detail": "6 SCHEDULED (~6 days)"
+    },
+    {
+      "check": "publish/tinytunes",
+      "status": "FAIL",
+      "detail": "0 PARTIAL, 30 PUBLISHED with gaps"
+    },
+    {
+      "check": "queue/sharper_daily",
+      "status": "PASS",
+      "detail": "40 SCHEDULED (~40 days)"
+    },
+    {
+      "check": "publish/sharper_daily",
+      "status": "FAIL",
+      "detail": "0 PARTIAL, 2 PUBLISHED with gaps"
+    },
+    {
+      "check": "queue/gta6_central",
+      "status": "FAIL",
+      "detail": "0 SCHEDULED \u2014 tomorrow posts nothing"
+    },
+    {
+      "check": "publish/gta6_central",
+      "status": "FAIL",
+      "detail": "0 PARTIAL, 6 PUBLISHED with gaps"
+    },
+    {
+      "check": "queue/mansi_wanders",
+      "status": "FAIL",
+      "detail": "0 SCHEDULED \u2014 tomorrow posts nothing"
+    },
+    {
+      "check": "publish/mansi_wanders",
+      "status": "PASS",
+      "detail": "every published item has all platforms"
+    },
+    {
+      "check": "disk",
+      "status": "PASS",
+      "detail": "27.2 GB free of 100 GB"
+    },
+    {
+      "check": "output",
+      "status": "PASS",
+      "detail": "88 mp4, 0.86 GB"
+    }
+  ]
+}

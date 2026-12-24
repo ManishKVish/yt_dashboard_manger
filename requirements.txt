@@ -1,0 +1,8 @@
+yt-dlp
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+google-genai
+youtube-transcript-api
+requests
+python-dotenv

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "car",
+    "label": "🚗 Car Tracking Puzzle",
+    "match": [
+      "car"
+    ]
+  },
+  {
+    "id": "card",
+    "label": "🃏 Find The Card",
+    "match": [
+      "card"
+    ]
+  },
+  {
+    "id": "mot",
+    "label": "🎯 Object Tracking (MOT)",
+    "match": [
+      "mot",
+      "track"
+    ]
+  },
+  {
+    "id": "matrix",
+    "label": "🔢 Matrix / Find The Odd One",
+    "match": [
+      "matrix"
+    ]
+  },
+  {
+    "id": "laser",
+    "label": "🔫 Laser Dodge Puzzle",
+    "match": [
+      "laser",
+      "doom",
+      "avenger"
+    ]
+  },
+  {
+    "id": "rocket",
+    "label": "🚀 Rocket Stop Puzzle",
+    "match": [
+      "rocket"
+    ]
+  },
+  {
+    "id": "sketch",
+    "label": "✏️ Spot The Difference",
+    "match": [
+      "sketch",
+      "spot"
+    ]
+  },
+  {
+    "id": "math",
+    "label": "➗ Math Brain Teaser",
+    "match": [
+      "math",
+      "puz20",
+      "teaser"
+    ]
+  }
+]

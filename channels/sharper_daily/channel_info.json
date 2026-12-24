@@ -1,0 +1,8 @@
+{
+  "channel_id": "UC6cH5vohTLlo1cLxsLlF3Cg",
+  "title": "1% Sharper Every Day",
+  "handle": "@1percent_sharper_daily",
+  "folder": "sharper_daily",
+  "verified_at": "2026-12-23T15:45:41+00:00",
+  "source": "youtube.channels.list(mine=True)"
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": [
+    "Which platforms each channel publishes to. publish_ledger.py reads this file.",
+    "A platform that is not listed for a channel is not attempted and is not counted",
+    "as a gap, so a channel with a broken or useless account cannot park its queue.",
+    "Edit the lists and the next autopilot run uses the new set. No restart is needed.",
+    "Telegram alerts (failed-upload notices) are separate and keep working."
+  ],
+  "default": ["youtube", "facebook", "instagram", "telegram"],
+  "channels": {
+    "tinytunes": ["youtube", "facebook"],
+    "sharper_daily": ["youtube", "instagram", "facebook"],
+    "gta6_central": ["youtube", "facebook"],
+    "mansi_wanders": ["youtube", "instagram"]
+  }
+}

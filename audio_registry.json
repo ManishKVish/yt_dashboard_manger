@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "audio": {
+    "bonk": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\bonk.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "bruh": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\bruh.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "emotional_damage": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\emotional_damage.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "faaa": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\faaa.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "gta_wasted": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\gta_wasted.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "oof": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\oof.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "record_scratch": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\record_scratch.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    },
+    "vine_boom": {
+      "file": "C:\\Users\\cloudbase-admin\\.gemini\\antigravity\\scratch\\audio_assets\\meme_sfx\\vine_boom.mp3",
+      "licence": "",
+      "source_url": "",
+      "verified": false,
+      "first_seen": "2026-12-07T06:34:54.077598Z"
+    }
+  }
+}

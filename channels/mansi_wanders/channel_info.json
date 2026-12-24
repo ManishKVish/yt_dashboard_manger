@@ -1,0 +1,8 @@
+{
+  "channel_id": "UCFNovL5Ydm0ojElcM07ohbg",
+  "title": "Mansi Wanders",
+  "handle": "@mansiwanders",
+  "folder": "mansi_wanders",
+  "verified_at": "2026-12-23T15:48:56+00:00",
+  "source": "youtube.channels.list(mine=True)"
+}

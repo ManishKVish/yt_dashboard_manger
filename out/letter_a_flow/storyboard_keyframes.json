@@ -1,0 +1,65 @@
+{
+  "topic": "Learn Letter A - Apple, Aeroplane, Alligator, Astronaut",
+  "style": "3D Pixar Storybook",
+  "aspect_ratio": "9:16",
+  "characters": [
+    {
+      "id": "char_apple",
+      "traits": "Cute 3D Pixar glossy red apple with a tiny green leaf, big expressive eyes, and cheerful smile"
+    },
+    {
+      "id": "char_aeroplane",
+      "traits": "Cute 3D Pixar sky-blue propeller aeroplane with friendly cartoon eyes on the windshield"
+    },
+    {
+      "id": "char_alligator",
+      "traits": "Cute 3D Pixar baby green alligator wearing a tiny yellow straw sunhat, big friendly eyes"
+    },
+    {
+      "id": "char_astronaut",
+      "traits": "Cute 3D Pixar toddler astronaut in a shiny white spacesuit with blue accents and clear visor"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "A_SH01",
+      "time": "0:00-0:08",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "A for Apple, shiny, red, and sweet! Smiling brightly on a sunny picnic table!",
+      "start_keyframe": "3D Pixar style glossy red apple with tiny green leaf and cute smiling face sitting on a warm wooden picnic table in a sunny orchard, vertical 9:16 framing, subject centered with clear top and bottom space",
+      "end_keyframe": "The cute red apple giggles and bounces gently as golden sunlight sparkles around it",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute glossy red apple with big sparkling eyes and a tiny green leaf sits on a wooden picnic table in a sunny orchard, wiggling happily and smiling as sunlight sparkles and butterflies drift past. Smooth gentle push-in camera, warm cinematic lighting.",
+      "sfx": "cheerful sparkle chime"
+    },
+    {
+      "shot_id": "A_SH02",
+      "time": "0:08-0:16",
+      "camera": "orbit, 35mm, eye-level",
+      "voiceover": "A for Aeroplane, zooming through the sky! Flying past fluffy white clouds up so high!",
+      "start_keyframe": "3D Pixar sky-blue propeller aeroplane with friendly eyes flying forward through bright blue sky and fluffy white clouds, vertical 9:16 framing, centered",
+      "end_keyframe": "The sky-blue aeroplane banks playfully through a cloud puff leaving a soft white trail",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute sky-blue propeller aeroplane with friendly cartoon eyes zooms playfully through fluffy white clouds under a bright sunny blue sky, spinning propeller and banking gently. Smooth dynamic tracking camera, vibrant warm Pixar lighting.",
+      "sfx": "gentle whoosh and propeller hum"
+    },
+    {
+      "shot_id": "A_SH03",
+      "time": "0:16-0:24",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "A for Alligator, smiling with a snap! Wearing a tiny sunhat by the mossy river!",
+      "start_keyframe": "3D Pixar baby green alligator wearing a tiny yellow sunhat sitting on a mossy riverbank, big friendly eyes and cheerful grin, vertical 9:16 framing, centered",
+      "end_keyframe": "The baby alligator claps its little paws and gives a cute playful grin",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute baby green alligator wearing a tiny yellow sunhat sits on a sunny mossy riverbank, winking and giving a friendly playful snap-smile while fireflies and water ripples shimmer around. Smooth gentle push-in camera, warm studio Pixar lighting.",
+      "sfx": "playful splash and pop"
+    },
+    {
+      "shot_id": "A_SH04",
+      "time": "0:24-0:32",
+      "camera": "crane_up, 35mm, low-angle",
+      "voiceover": "A for Astronaut, reaching for the stars! Waving by the glowing moon! A, A, Letter A!",
+      "start_keyframe": "3D Pixar toddler astronaut in a shiny white spacesuit floating happily near a glowing yellow crescent moon and twinkling stars, vertical 9:16 framing, centered",
+      "end_keyframe": "The toddler astronaut waves both hands joyfully as colorful stardust twinkles around",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute toddler astronaut in a shiny white spacesuit floats weightlessly in deep indigo space near a glowing yellow moon and twinkling stars, waving joyfully and reaching toward a shooting star. Smooth gentle crane-up camera, magical Pixar lighting.",
+      "sfx": "magical twinkling chimes"
+    }
+  ]
+}

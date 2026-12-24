@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "sharper_triangle_logic",
+    "title": "Triangle Logic Matrix (95% Fail)",
+    "hook": "ONLY 5% SOLVE THIS!",
+    "yt_title": "95% Fail This Triangle Math Matrix! 🧠 What Number Replaces '?' #Shorts",
+    "description": "1% Sharper Every Day in 20 Seconds! 🧠⏱️\nCan you find the missing number inside the final triangle before the timer runs out?\n\nComment your answer (A, B, C, or D) below! 👇\n\n#Shorts #Puzzles #IQTest #BrainTeaser #1PercentSmarter #MathRiddle #Reels",
+    "tags": ["puzzles", "iqtest", "braingym", "logic", "mathriddle", "1percentsharper", "shorts"],
+    "song_lyrics": "##\nThree numbers on the edge, one number in the core!\nAdd the bottom two, multiply by the top once more!\nTen times nine gives ninety bright!\nComment down below if you got it right!\n##",
+    "scenes": [
+      {
+        "text": "Three numbers on the edge, one number in the core!",
+        "prompt": "futuristic glowing holographic neon puzzle triangle floating in digital space, cinematic 3D render, dark navy cyberpunk studio, 9:16 portrait"
+      },
+      {
+        "text": "Add the bottom two, multiply by the top once more!",
+        "prompt": "glowing neon numbers 4 and 6 combining with a plus sign, laser mathematical formulas, high tech 3D laboratory, 9:16 portrait"
+      },
+      {
+        "text": "Ten times nine gives ninety bright!",
+        "prompt": "golden glowing number 90 bursting with brilliant sparks and particles, cinematic 3D lighting, 9:16 portrait"
+      },
+      {
+        "text": "Comment down below if you got it right!",
+        "prompt": "cyberpunk digital scoreboard with question mark in neon pink and cyan, countdown timer, high-energy 3D background, 9:16 portrait"
+      }
+    ]
+  },
+  {
+    "slug": "sharper_count_triangles",
+    "title": "How Many Triangles Do You See?",
+    "hook": "COUNT CAREFULLY!",
+    "yt_title": "How Many Triangles Do You See? 📐 90% Miss The Hidden Ones! #Shorts",
+    "description": "Geometric challenge for your daily brain gym! 📐🧠\n90% of people miss the double and triple segments.\n\nDrop your final count in the comments! 👇\n\n#Shorts #Geometry #BrainTeaser #IQTest #1PercentSmarter #Puzzles #Reels",
+    "tags": ["geometry", "counttriangles", "brainteaser", "iqtest", "puzzle", "1percentsharper", "shorts"],
+    "song_lyrics": "##\nOne two three on every floor!\nSix times three gives eighteen more!\nSmall and medium, large and grand!\nSmartest puzzle minds across the land!\n##",
+    "scenes": [
+      {
+        "text": "One two three on every floor!",
+        "prompt": "giant glowing geometric prism triangle dividing into glowing neon sections, 3D abstract mathematical art, 9:16 portrait"
+      },
+      {
+        "text": "Six times three gives eighteen more!",
+        "prompt": "neon cyan and amber laser lines highlighting geometric sub-triangles, glowing grid room, 9:16 portrait"
+      },
+      {
+        "text": "Small and medium, large and grand!",
+        "prompt": "holographic geometric glass structure rotating with luminous reflections, cinematic octane 3D render, 9:16 portrait"
+      },
+      {
+        "text": "Smartest puzzle minds across the land!",
+        "prompt": "golden brain trophy glowing with intellectual energy, neon particles, cinematic dark studio, 9:16 portrait"
+      }
+    ]
+  },
+  {
+    "slug": "sharper_clock_mirror",
+    "title": "The Clock Mirror Reflection Trap",
+    "hook": "THE MIRROR TRAP!",
+    "yt_title": "Mirror Shows 3:40! What Is The Real Time? ⏰ 95% Trap! #Shorts",
+    "description": "Adults get trapped by this classic optical reflection riddle! ⏰🪞\nIf a mirror shows 3:40, what time is the actual clock showing?\n\nSubtract from 11:60 to avoid the trap!\nComment your answer below! 👇\n\n#Shorts #ClockRiddle #OpticalTrap #IQTest #BrainTeaser #1PercentSmarter #Reels",
+    "tags": ["clockpuzzle", "opticaltrap", "reflectionriddle", "iqtest", "brainteaser", "1percentsharper", "shorts"],
+    "song_lyrics": "##\nMirror says three forty, but what does the clock say?\nSubtract from eleven sixty to clear the mist away!\nEight twenty is the real time, don't fall for the trick!\nJoin one percent sharper, make your thinking quick!\n##",
+    "scenes": [
+      {
+        "text": "Mirror says three forty, but what does the clock say?",
+        "prompt": "vintage glowing clock reflecting inside a mystical antique mirror, glass reflections, floating numbers, cinematic 3D lighting, 9:16 portrait"
+      },
+      {
+        "text": "Subtract from eleven sixty to clear the mist away!",
+        "prompt": "glowing neon mathematical equation 11:60 minus 3:40 floating in a cosmic dark room, laser beam numbers, 9:16 portrait"
+      },
+      {
+        "text": "Eight twenty is the real time, don't fall for the trick!",
+        "prompt": "brilliant glowing clock face pointing exactly to 8:20 with radiant golden hands, luxury 3D render, 9:16 portrait"
+      },
+      {
+        "text": "Join one percent sharper, make your thinking quick!",
+        "prompt": "futuristic digital logo 1% Sharper Every Day glowing in electric gold and cyan, triumphant fireworks, 9:16 portrait"
+      }
+    ]
+  }
+]

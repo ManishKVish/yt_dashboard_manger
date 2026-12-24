@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "launch_sales_record",
+    "kicker": "NUMBERS",
+    "image": "neon_street.jpg",
+    "title": "GTA 6's First Day Was Record Breaking",
+    "yt_title": "GTA 6 Broke Every Launch Record 💰 #Shorts",
+    "hook": "RECORD BREAKING LAUNCH",
+    "description": "Rockstar says GTA 6 made $3.79bn in its first day. Sensor Tower's estimate is 24.5 million units and about $2.36bn. Two different methods, two different numbers - both enormous.\n\nSources: Rockstar Games first-day statement (via The Verge, Nov 2026); Sensor Tower estimate reported by BBC News, 20 November 2026.\n\n#Shorts #GTA6 #GTA6Sales #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 sales", "GTA 6 launch", "Rockstar Games", "GTA 6 News", "Shorts"],
+    "beats": [
+      {"say": "GTA six did not just launch. It broke the record.", "show": "IT BROKE\nTHE RECORD"},
+      {"say": "Rockstar says the game made three point seven nine billion dollars in its first day.", "show": "ROCKSTAR:\n$3.79 BILLION, DAY ONE"},
+      {"say": "Sensor Tower's estimate is different. About twenty four and a half million units, and two point three six billion dollars.", "show": "SENSOR TOWER:\n24.5M UNITS, $2.36B"},
+      {"say": "The two numbers disagree because they measure different things. Units, or total spend. Both are estimates.", "show": "TWO METHODS,\nTWO NUMBERS"},
+      {"say": "Cloudflare says UK PlayStation downloads peaked at eight point six times normal at launch.", "show": "UK DOWNLOADS:\n8.6x NORMAL"},
+      {"say": "Either way, no game has ever opened this big. Follow for the real numbers as they are confirmed.", "show": "BIGGEST LAUNCH\nEVER MADE"}]
+  },
+  {
+    "slug": "patch_1003000",
+    "kicker": "UPDATE",
+    "image": "night_lights.jpg",
+    "title": "GTA 6's Biggest Patch Yet",
+    "yt_title": "GTA 6's Biggest Patch Yet (1.003.000) 🔧 #Shorts",
+    "hook": "BIGGEST PATCH YET",
+    "description": "Update 1.003.000 landed 30 November 2026 on PS5 and Xbox Series X|S. Outlets report 117 fixes and about 2.34 GB on Xbox, including the exploits that were going around in week one.\n\nSources: Rockstar Support title update notes; IGN, TheSixthAxis, Tbreak patch coverage (30 Nov - 3 Dec 2026).\n\n#Shorts #GTA6 #GTA6Update #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 update", "GTA 6 patch notes", "GTA 6 exploit", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "GTA six just got its biggest patch yet.", "show": "BIGGEST PATCH YET"},
+      {"say": "Update one point zero zero three point zero zero zero landed on November thirtieth, on PS five and Xbox Series X and S.", "show": "1.003.000\n30 NOV 2026"},
+      {"say": "Outlets report one hundred and seventeen fixes, and about two point three four gigabytes on Xbox.", "show": "117 FIXES,\n~2.34 GB"},
+      {"say": "The big one: it kills the exploits players found in week one, the ones that were spreading fast.", "show": "WEEK ONE EXPLOITS\nPATCHED"},
+      {"say": "Players have already found two changes Rockstar did not mention in the notes.", "show": "TWO SECRET\nCHANGES"},
+      {"say": "No PC version, and no online mode announcement. That is still true today.", "show": "STILL NO PC,\nNO ONLINE"}]
+  },
+  {
+    "slug": "chapter4_90_percent",
+    "kicker": "DATA",
+    "image": "coastal_aerial.jpg",
+    "title": "90% of GTA 6 Players Haven't Finished Chapter 4",
+    "yt_title": "90% of GTA 6 Players Are Stuck Here 😳 #Shorts",
+    "hook": "90% ARE STUCK",
+    "description": "Trophy-tracker data reported on 6 December 2026 suggests about nine in ten tracked GTA 6 players had not finished Chapter 4 two weeks after launch. Trackers only see players who are signed up, so treat it as a sample, not a census.\n\nSources: trophy-tracker data reported by G6 World, 6 December 2026.\n\n#Shorts #GTA6 #GTA6Story #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 story", "GTA 6 Chapter 4", "GTA 6 stats", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "Two weeks after launch, most GTA six players have not finished chapter four.", "show": "MOST HAVE NOT\nFINISHED CHAPTER 4"},
+      {"say": "Trophy tracker data suggests about nine in ten tracked players are still behind that point.", "show": "ABOUT 9 IN 10\nPLAYERS"},
+      {"say": "Read that carefully: trackers only see players who signed up. It is a sample, not everyone.", "show": "A SAMPLE,\nNOT EVERYONE"},
+      {"say": "Which is not a criticism. This map is enormous, and most people are just driving around.", "show": "THE MAP IS\nENORMOUS"},
+      {"say": "If you are one of them, you are in the majority, not behind.", "show": "YOU ARE IN\nTHE MAJORITY"},
+      {"say": "Follow for the numbers nobody else is reading properly.", "show": "FOLLOW FOR\nTHE REAL DATA"}]
+  }
+]

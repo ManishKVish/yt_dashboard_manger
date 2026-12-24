@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Shorts Studio - Cookie Auto-Sync",
+  "version": "2.0.0",
+  "description": "Pushes signed-in YouTube, Instagram and Facebook cookies to the Shorts Studio hub so video downloads stop hitting login walls.",
+  "permissions": ["cookies", "alarms"],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.google.com/*",
+    "*://*.instagram.com/*",
+    "*://*.facebook.com/*",
+    "http://127.0.0.1:5050/*",
+    "http://localhost:5050/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Shorts Studio Cookie Sync"
+  }
+}

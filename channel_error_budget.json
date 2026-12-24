@@ -1,0 +1,18 @@
+{
+  "tinytunes": {
+    "consecutive_failures": 0,
+    "paused": false
+  },
+  "sharper_daily": {
+    "consecutive_failures": 0,
+    "paused": false
+  },
+  "gta6_central": {
+    "consecutive_failures": 0,
+    "paused": false
+  },
+  "mansi_wanders": {
+    "consecutive_failures": 0,
+    "paused": false
+  }
+}

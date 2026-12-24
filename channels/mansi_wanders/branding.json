@@ -1,0 +1,38 @@
+{
+  "channel_id": "mansi_wanders",
+  "full_title": "Mansi Wanders - Indian Girl Travel, Food and Different Dress Looks",
+  "short_name": "Mansi Wanders",
+  "handle": "@mansiwanders",
+  "tagline": "India Se Duniya Tak - Ek Ladki, Hazaron Raste, Har Trip Me Naya Look",
+  "category": "People & Blogs (YT) / Travel Blogger & Video Creator (FB/IG)",
+  "accounts": {
+    "youtube": {
+      "email": "manishkv9099@gmail.com",
+      "channel_id": "UCFNovL5Ydm0ojElcM07ohbg",
+      "url": "https://www.youtube.com/channel/UCFNovL5Ydm0ojElcM07ohbg",
+      "studio_profile_url": "https://studio.youtube.com/channel/UCFNovL5Ydm0ojElcM07ohbg/editing/profile",
+      "status": "Channel created, description & category saved. Profile photo manual upload + OAuth token.json pending."
+    },
+    "facebook": {
+      "email": "manishkv9099@gmail.com",
+      "page_name": "Mansi Wanders",
+      "status": "Page created (Step 3 of 5). Instagram link + Meta OAuth pending."
+    },
+    "instagram": {
+      "email": "manishkv9099+mansi@gmail.com",
+      "username": "mansiwanders",
+      "status": "Sign-up form filled. Needs password, birthday, CAPTCHA & 6-digit email code, then bio, photo & FB link."
+    }
+  },
+  "instagram_bio": "Mansi | Indian Girl Travel Creator\nNew Place, New Dress, New Story\nHidden Places • Budget Trips • Food • Looks\nNew Post Every Week",
+  "yt_fb_description": "Welcome to Mansi Wanders! Hi, I am Mansi, an Indian girl travelling India to the world. India Se Duniya Tak - Ek Ladki, Hazaron Raste, Har Trip Me Naya Look. On this channel I post travel photos and videos in a different dress in every place — one trip, one new look, one new story, with hidden places, budget travel, solo girl travel tips, street food and beautiful Indian and western dress looks.",
+  "hashtags": [
+    "#MansiWanders",
+    "#IndianGirlTravel",
+    "#DifferentDress",
+    "#TravelLooks",
+    "#BudgetTravelIndia",
+    "#HiddenPlacesIndia",
+    "#IndiaSeDuniyaTak"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "goty_sweep",
+    "kicker": "AWARDS",
+    "image": "goty_trophy_stage.jpg",
+    "title": "GTA 6 Won Game of the Year",
+    "yt_title": "GTA 6 Wins Game of the Year \ud83c\udfc6 8 Awards in One Night #Shorts",
+    "hook": "8 AWARDS, 1 NIGHT",
+    "description": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026 on 10 December at the Peacock Theater in Los Angeles. It took eight awards from nine nominations. Its only loss was Best Art Direction, which went to The Legend of Zelda: Ocarina of Time. The eight-win night is the second biggest in the show's history, behind Clair Obscur: Expedition 33 with nine in 2025.\n\nSources: The Game Awards winners pages; Variety, 11 December 2026; Epic Games Store winners list, 11 December 2026; NPR, 10 December 2026.\n\n#Shorts #GTA6 #GameOfTheYear #TheGameAwards #RockstarGames",
+    "tags": ["GTA 6", "GTA 6 Game of the Year", "The Game Awards 2026", "Rockstar Games", "GTA 6 News", "Shorts"],
+    "beats": [
+      {"say": "It is official. GTA six is game of the year.", "show": "GAME OF THE YEAR"},
+      {"say": "The Game Awards gave the top prize on December tenth, at the Peacock Theater in Los Angeles.", "show": "10 DEC 2026\nLOS ANGELES"},
+      {"say": "GTA six walked in with nine nominations. It walked out with eight awards.", "show": "9 NOMINATIONS\n8 WINS"},
+      {"say": "It took best game direction, best narrative, best audio design, best action adventure, best score and music, and the fan vote.", "show": "SIX MORE\nTROPHIES"},
+      {"say": "It lost only one award. Best art direction went to the Zelda Ocarina of Time remake.", "show": "ONE LOSS:\nART DIRECTION"},
+      {"say": "That is the second biggest single night in the history of the show. Follow for more GTA six news.", "show": "SECOND BIGGEST\nNIGHT EVER"}
+    ]
+  },
+  {
+    "slug": "lucia_best_performance",
+    "kicker": "AWARDS",
+    "image": "lucia_award_silhouette.jpg",
+    "title": "The Actress Behind Lucia Won Best Performance",
+    "yt_title": "Lucia's Actress Just Won Best Performance \ud83c\udfc6 #Shorts",
+    "hook": "LUCIA IS AN AWARD WINNER",
+    "description": "Manni L. Perez won Best Performance at The Game Awards 2026 for playing Lucia Caminos in Grand Theft Auto VI. It was the first major award of the night. In her speech she thanked the 5,000-plus Rockstar staff she worked with over eight years, and said the game shows what happens when real artists and real people collaborate, \"not just systems, not just AI, but people\".\n\nSources: Polygon, 11 December 2026; The Guardian, 11 December 2026; Tempo, 11 December 2026 (quoting Complex); BBC Newsbeat, 11 December 2026.\n\n#Shorts #GTA6 #Lucia #ManniPerez #TheGameAwards #RockstarGames",
+    "tags": ["GTA 6", "Manni L. Perez", "Lucia Caminos", "GTA 6 Best Performance", "The Game Awards 2026", "Shorts"],
+    "beats": [
+      {"say": "The woman behind Lucia is now an award winner.", "show": "LUCIA WON\nBEST PERFORMANCE"},
+      {"say": "Manni L. Perez won best performance at The Game Awards, for playing Lucia Caminos in GTA six.", "show": "MANNI L. PEREZ\nAS LUCIA CAMINOS"},
+      {"say": "It was the first big award of the night.", "show": "FIRST BIG AWARD\nOF THE NIGHT"},
+      {"say": "She said she had a speech ready, then decided to speak from the heart. Sorry, Rockstar, she joked.", "show": "\"SORRY,\nROCKSTAR\""},
+      {"say": "She thanked more than five thousand Rockstar staff, and said their love for games kept her going for eight years.", "show": "5,000+ PEOPLE\n8 YEARS"},
+      {"say": "Her point was simple. Real people made this game, not just systems, and not just AI. Follow for more GTA six news.", "show": "PEOPLE, NOT\nJUST SYSTEMS"}
+    ]
+  },
+  {
+    "slug": "sales_60m_estimate",
+    "kicker": "NUMBERS",
+    "image": "sales_skyline_beams.jpg",
+    "title": "GTA 6 Sales Estimate Hits 60 Million",
+    "yt_title": "60 Million Copies in 21 Days? GTA 6 Numbers \ud83d\ude33 #Shorts",
+    "hook": "60 MILLION IN 21 DAYS",
+    "description": "Alinea Analytics estimated on 10 December 2026 that GTA 6 reached about 60 million sales in 21 days. This is an analyst estimate, not an official Rockstar or Take-Two figure. GameDiscoverCo modelled November sales at about 58.5 million after the third weekend. Ampere Analysis linked more than 350,000 PS4-to-PS5 upgrades to the launch period, and 40 percent of those buyers had not used their PS4 in the past year.\n\nSources: Rockstar Report, 10 December 2026 (Alinea Analytics; Ampere Analysis via GamesIndustry.biz); GameDiscoverCo model.\n\n#Shorts #GTA6 #GTA6Sales #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 sales", "GTA 6 60 million", "PS5 sales", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "Twenty one days after launch, one estimate says GTA six sold sixty million copies.", "show": "60 MILLION\nIN 21 DAYS"},
+      {"say": "Alinea Analytics published that estimate on December tenth. Rockstar has not confirmed any number.", "show": "AN ESTIMATE,\nNOT OFFICIAL"},
+      {"say": "A second model, from GameDiscoverCo, put November sales at about fifty eight and a half million.", "show": "OTHER MODEL:\n58.5 MILLION"},
+      {"say": "Ampere Analysis found something else. More than three hundred and fifty thousand people moved from PS four to PS five after launch.", "show": "350,000+\nCONSOLE UPGRADES"},
+      {"say": "Four in ten of them had not touched their PS four in the past year.", "show": "4 IN 10 HAD\nSTOPPED PLAYING"},
+      {"say": "So the game did not only sell copies. It sold consoles. Follow for numbers checked against the source.", "show": "IT SOLD\nCONSOLES TOO"}
+    ]
+  },
+  {
+    "slug": "patch_1003001",
+    "kicker": "UPDATE",
+    "image": "patch_neon_wrench.jpg",
+    "title": "GTA 6 Patch 1.003.001 Fixed Stuck Missions",
+    "yt_title": "GTA 6 Patch Fixed 3 Stuck Missions \ud83d\udd27 #Shorts",
+    "hook": "3 MISSIONS UNSTUCK",
+    "description": "GTA 6 update 1.003.001 released on 8 December 2026 for PS5 and Xbox Series X|S. Rockstar's notes name three missions with progress blockers: Fully Catered, Power Play and The Cartel Heist. The patch also fixes more autosave problems. VGC reports the download is about 600 MB on PS5 and about 1.7 GB on Xbox Series X|S. Outlets report it also removed a money glitch that Rockstar did not list.\n\nSources: Rockstar Support title update 1.003.001 notes; Eurogamer, 8 December 2026; VGC, 8 December 2026; Tbreak, updated 9 December 2026.\n\n#Shorts #GTA6 #GTA6Update #GTA6Patch #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 update", "GTA 6 patch notes", "GTA 6 glitch", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "GTA six got another patch on December eighth.", "show": "PATCH\n8 DEC 2026"},
+      {"say": "Version one point zero zero three point zero zero one hit PS five, and Xbox Series X and S.", "show": "1.003.001"},
+      {"say": "It fixes progress blockers in three named missions. Fully Catered, Power Play, and The Cartel Heist.", "show": "FULLY CATERED\nPOWER PLAY\nTHE CARTEL HEIST"},
+      {"say": "It also fixes more autosave problems. Some players had lost the start of their progress before this.", "show": "AUTOSAVE\nFIXED AGAIN"},
+      {"say": "The download is about six hundred megabytes on PS five, and about one point seven gigabytes on Xbox.", "show": "600 MB PS5\n1.7 GB XBOX"},
+      {"say": "Outlets report it also removed a money glitch that Rockstar did not list in the notes. Follow for every patch.", "show": "AN UNLISTED FIX"}
+    ]
+  }
+]

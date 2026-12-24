@@ -1,0 +1,65 @@
+{
+  "topic": "Learn Letter C - Cat, Car, Cupcake, Cow",
+  "style": "3D Pixar Storybook",
+  "aspect_ratio": "9:16",
+  "characters": [
+    {
+      "id": "char_cat",
+      "traits": "Cute 3D Pixar fluffy ginger kitten with sparkling green eyes playing with red yarn"
+    },
+    {
+      "id": "char_car",
+      "traits": "Cute 3D Pixar bright red cartoon toy race car with friendly eyes on the windshield"
+    },
+    {
+      "id": "char_cupcake",
+      "traits": "Cute 3D Pixar vanilla cupcake with pastel pink frosting swirl and rainbow sprinkles"
+    },
+    {
+      "id": "char_cow",
+      "traits": "Cute 3D Pixar black and white baby dairy cow with a shiny yellow bell"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "C_SH01",
+      "time": "0:00-0:08",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "C for Cat, purring soft and warm! A fluffy ginger kitten playing with bright red yarn!",
+      "start_keyframe": "3D Pixar fluffy ginger kitten with sparkling green eyes batting playfully at a ball of red yarn on a cozy sunlit rug, vertical 9:16 framing, centered",
+      "end_keyframe": "The ginger kitten pounces gently on the yarn and tilts its head adorably",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute fluffy ginger kitten with sparkling green eyes bats playfully at a rolling ball of bright red yarn on a cozy sunlit rug, tilting its head and purring happily. Smooth push-in camera, warm cozy Pixar lighting.",
+      "sfx": "soft kitten purr and bell"
+    },
+    {
+      "shot_id": "C_SH02",
+      "time": "0:08-0:16",
+      "camera": "orbit, 35mm, eye-level",
+      "voiceover": "C for Car, zooming down the road! A cute yellow wooden toy car rolling past green hills!",
+      "start_keyframe": "3D Pixar bright red cartoon toy race car zooming along a smooth curvy road with rolling green hills, vertical 9:16 framing, centered",
+      "end_keyframe": "The red toy race car zooms around a sunny bend with happy bouncing wheels",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute bright red cartoon toy race car with friendly eyes zooms happily along a curvy country road past rolling green hills under a sunny blue sky, wheels spinning playfully. Smooth tracking camera, vibrant Pixar lighting.",
+      "sfx": "playful vroom zoom"
+    },
+    {
+      "shot_id": "C_SH03",
+      "time": "0:16-0:24",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "C for Cupcake, topped with sugary swirl! Pink frosting and rainbow sprinkles on a sweet treat!",
+      "start_keyframe": "3D Pixar delicious vanilla cupcake with pastel pink frosting swirl and rainbow sprinkles on a pastel plate, vertical 9:16 framing, centered",
+      "end_keyframe": "Colorful rainbow sprinkles sparkle gently as the cupcake glows warmly",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A delicious 3D Pixar vanilla cupcake topped with a tall pastel pink frosting swirl and shimmering rainbow sprinkles rotates gently on a pastel bakery plate while magical sugar sparkles drift down. Smooth push-in camera, soft studio lighting.",
+      "sfx": "sweet twinkling chime"
+    },
+    {
+      "shot_id": "C_SH04",
+      "time": "0:24-0:32",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "C for Cow, grazing in the green! A friendly black and white calf with a yellow bell! C, C, Letter C!",
+      "start_keyframe": "3D Pixar sweet black and white baby dairy cow standing in a flower meadow wearing a yellow bell, vertical 9:16 framing, centered",
+      "end_keyframe": "The baby cow wiggles its ears, rings its tiny yellow bell, and smiles cheerfully",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute black and white baby dairy cow wearing a shiny yellow neck bell stands in a sunlit green flower meadow, chewing happily, wiggling its ears, and smiling warmly at the camera. Smooth gentle push-in camera, golden Pixar lighting.",
+      "sfx": "gentle cowbell ding"
+    }
+  ]
+}

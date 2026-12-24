@@ -1,0 +1,65 @@
+{
+  "topic": "Learn Letter B - Ball, Butterfly, Banana, Bear",
+  "style": "3D Pixar Storybook",
+  "aspect_ratio": "9:16",
+  "characters": [
+    {
+      "id": "char_ball",
+      "traits": "Cute 3D Pixar colorful rainbow-striped bouncy rubber toy ball with glossy sheen"
+    },
+    {
+      "id": "char_butterfly",
+      "traits": "Cute 3D Pixar magical iridescent blue and yellow butterfly with big friendly eyes"
+    },
+    {
+      "id": "char_banana",
+      "traits": "Cute 3D Pixar smiling ripe yellow banana with a cheerful cartoon face"
+    },
+    {
+      "id": "char_bear",
+      "traits": "Cute 3D Pixar fluffy brown teddy bear cub holding a tiny jar of golden honey"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "B_SH01",
+      "time": "0:00-0:08",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "B for Ball, bouncing up and down! A bright striped toy ball on the green playground grass!",
+      "start_keyframe": "3D Pixar colorful striped rubber toy ball bouncing on vibrant green playground grass in morning sunlight, vertical 9:16 framing, centered",
+      "end_keyframe": "The striped ball bounces high with joyful squash-and-stretch and lands softly on the grass",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A bright colorful striped rubber toy ball bounces joyfully up and down with smooth squash-and-stretch motion on lush green playground grass under warm morning sunshine. Smooth tracking camera, vibrant Pixar rendering.",
+      "sfx": "boing bounce"
+    },
+    {
+      "shot_id": "B_SH02",
+      "time": "0:08-0:16",
+      "camera": "orbit, 35mm, eye-level",
+      "voiceover": "B for Butterfly, dancing in the air! Blue and yellow wings fluttering over pink daisies!",
+      "start_keyframe": "3D Pixar iridescent blue and yellow butterfly fluttering gracefully above blooming pink daisies, vertical 9:16 framing, centered",
+      "end_keyframe": "The butterfly does a gentle loop in the air leaving tiny golden pollen sparkles",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A magical iridescent blue and yellow 3D Pixar butterfly flutters its wings gracefully, dancing in a gentle loop above blooming pink daisies in a sunlit meadow with floating sparkles. Smooth orbit camera, dreamy warm lighting.",
+      "sfx": "soft wing flutter and chime"
+    },
+    {
+      "shot_id": "B_SH03",
+      "time": "0:16-0:24",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "B for Banana, yellow, ripe, and sweet! Standing proudly with a big happy smile!",
+      "start_keyframe": "3D Pixar smiling yellow ripe banana standing proudly on a sunny wooden kitchen table, vertical 9:16 framing, centered",
+      "end_keyframe": "The cute yellow banana does a cheerful little dance wiggle and grins",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. A cute smiling yellow ripe banana with big cheerful eyes stands on a bright wooden kitchen table, doing a happy little dance wiggle in warm morning sunlight. Smooth push-in camera, crisp Pixar studio lighting.",
+      "sfx": "cheerful marimba pop"
+    },
+    {
+      "shot_id": "B_SH04",
+      "time": "0:24-0:32",
+      "camera": "push_in, 35mm, eye-level",
+      "voiceover": "B for Bear, fluffy, brown, and warm! Hugging a tiny jar of golden honey! B, B, Letter B!",
+      "start_keyframe": "3D Pixar fluffy brown teddy bear cub sitting in a cozy sunlit clearing holding a tiny jar of golden honey, vertical 9:16 framing, centered",
+      "end_keyframe": "The bear cub hugs the honey jar happily and waves a fluffy paw at the camera",
+      "motion_prompt": "3D Pixar storybook animation, vertical 9:16, centered subject with clear top and bottom margins. An adorable fluffy brown bear cub with big sparkling eyes sits in a sunlit forest clearing hugging a tiny jar of golden honey, wiggling its ears and waving warmly. Smooth gentle push-in camera, warm golden hour Pixar lighting.",
+      "sfx": "warm happy giggle chime"
+    }
+  ]
+}

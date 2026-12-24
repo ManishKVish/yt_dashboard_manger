@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "pc_where_is_it",
+    "kicker": "NEWS",
+    "title": "GTA 6 on PC: What's Actually Confirmed",
+    "yt_title": "GTA 6 on PC: What's Actually Confirmed 👀 #Shorts",
+    "hook": "WHERE IS GTA 6 ON PC?",
+    "description": "No PC version of GTA 6 has been announced. Here is what is confirmed, what is reported, and what is fake.\n\nSources: Rockstar/Take-Two platform listings (PS5, Xbox Series X|S), GamesBeat PC window report, Take-Two's December 2026 copyright notices.\n\n#Shorts #GTA6 #GTA6PC #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 PC", "GTA 6 PC release date", "Rockstar Games", "GTA 6 News", "Shorts"],
+    "beats": [
+      {"say": "Everyone is asking: where is GTA six on PC?", "show": "WHERE IS\nGTA 6 ON PC?"},
+      {"say": "Confirmed: PlayStation five and Xbox Series X and S. Nothing else.", "show": "PS5 + XBOX ONLY"},
+      {"say": "No PC version, no date, no specs. Anyone selling a PC copy is lying.", "show": "NO PC VERSION.\nNO DATE."},
+      {"say": "Only signal: a press report of early twenty twenty seven. Reported, not confirmed.", "show": "2027? REPORTED,\nNOT CONFIRMED"},
+      {"say": "Take-Two's takedowns call fan ports a build before its commercial release. That is legal wording, not a date.", "show": "LEGAL WORDS\nARE NOT A DATE"},
+      {"say": "Nobody outside Rockstar knows. Follow and you will hear it first.", "show": "NOBODY KNOWS YET.\nFOLLOW."}
+    ]
+  },
+  {
+    "slug": "pc_downloads_are_fake",
+    "kicker": "WARNING",
+    "title": "Those GTA 6 PC Downloads Are Fake",
+    "yt_title": "Those GTA 6 PC Downloads Are Fake ⚠️ #Shorts",
+    "hook": "GTA 6 PC DOWNLOADS ARE FAKE",
+    "description": "There is no official PC version of GTA 6. Unofficial ports built from leaked console files were hit with copyright takedowns in December 2026.\n\nSources: Rockstar platform listings, Take-Two copyright notices (1 and 3 December 2026), press reporting on removed repositories.\n\n#Shorts #GTA6 #GTA6PC #Scam #RockstarGames",
+    "tags": ["GTA 6", "GTA 6 PC", "GTA 6 scam", "GTA 6 download", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "Searched GTA six PC download this week? You walked into a trap.", "show": "GTA 6 PC DOWNLOADS\nARE FAKE"},
+      {"say": "There is no PC version. No specs, no pre orders, no installer.", "show": "NO INSTALLER\nEXISTS"},
+      {"say": "Within days, people built unofficial ports from leaked console files.", "show": "FAKE PORTS FROM\nLEAKED FILES"},
+      {"say": "Take-Two sent copyright notices in December. Roughly eight thousand repositories were removed.", "show": "~8,000 REPOS\nREMOVED"},
+      {"say": "That is a takedown, not a release. Download one and you risk malware or a lawsuit.", "show": "MALWARE,\nOR A LAWSUIT"},
+      {"say": "When a real PC version exists, this channel tells you. Until then, do not touch it.", "show": "DON'T TOUCH IT"}
+    ]
+  },
+  {
+    "slug": "xbox_one_can_play",
+    "kicker": "HOW TO",
+    "title": "You Can Play GTA 6 on an Old Xbox",
+    "yt_title": "You Can Play GTA 6 on an Old Xbox 🎮 #Shorts",
+    "hook": "NO NEW CONSOLE NEEDED",
+    "description": "Xbox Cloud Gaming streams GTA 6 to Xbox One, Series S and Series X using Series S settings. You still need to own the game.\n\nSource: Xbox announcement and The Verge coverage, November 2026. PlayStation's cloud route is PS5 and PlayStation Portal only.\n\n#Shorts #GTA6 #Xbox #XboxCloudGaming #GTA6News",
+    "tags": ["GTA 6", "GTA 6 Xbox One", "Xbox Cloud Gaming", "GTA 6 cloud", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "You do not need a new console for GTA six.", "show": "NO NEW CONSOLE\nNEEDED"},
+      {"say": "Xbox confirmed it streams through Xbox Cloud Gaming to Xbox One, Series S and Series X.", "show": "STREAMS TO\nXBOX ONE"},
+      {"say": "It runs on Series S settings on a server. No install, no upgrade.", "show": "SERIES S SETTINGS,\nSTREAMED"},
+      {"say": "You still need to own the game. Cloud is delivery, not a free pass.", "show": "YOU STILL\nNEED THE GAME"},
+      {"say": "PlayStation owners get no such deal. Sony's route is PS five and the Portal.", "show": "PS4 GETS\nNOTHING"},
+      {"say": "That is the cheapest door into Leonida. Follow for more real workarounds.", "show": "THE CHEAPEST\nWAY IN"}
+    ]
+  },
+  {
+    "slug": "pc_wait_pattern",
+    "kicker": "BREAKDOWN",
+    "title": "How Long the GTA 6 PC Wait Really Is",
+    "yt_title": "How Long the GTA 6 PC Wait Really Is ⏳ #Shorts",
+    "hook": "THE ROCKSTAR PC PATTERN",
+    "description": "Rockstar's last two big PC ports took 19 months and about 12 months. Applying that to GTA 6's console launch is context, not a release date.\n\nSources: GTA V console Sept 2013 / PC April 2015; Red Dead Redemption 2 console Oct 2018 / PC Nov 2019; GamesBeat PC window report for GTA 6.\n\n#Shorts #GTA6 #GTA6PC #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 PC", "GTA 6 PC release date", "Red Dead Redemption 2", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "Rockstar has a pattern for PC releases, and it is not kind.", "show": "THE ROCKSTAR\nPC PATTERN"},
+      {"say": "GTA five hit consoles in twenty thirteen. PC players waited nineteen months.", "show": "GTA 5:\n19 MONTHS"},
+      {"say": "Red Dead two launched in twenty eighteen. PC came about a year later.", "show": "RDR2:\n~12 MONTHS"},
+      {"say": "Apply that to November twenty twenty six and you land in twenty twenty eight.", "show": "THAT LANDS\nIN 2028"},
+      {"say": "The press report says twenty twenty seven. Both are guesses. Rockstar has said nothing.", "show": "2027 OR 2028?\nBOTH GUESSES"},
+      {"say": "So plan for a long wait. This channel does the checking for you.", "show": "PLAN FOR\nTHE LONG WAIT"}
+    ]
+  },
+  {
+    "slug": "why_no_pc_version",
+    "kicker": "OPINION",
+    "title": "Why GTA 6 Has No PC Version Yet",
+    "yt_title": "Why GTA 6 Has No PC Version Yet 💰 #Shorts",
+    "hook": "WHY NO PC VERSION?",
+    "description": "My take on the business reasoning behind a console-first launch: two sales windows, console marketing deals, and the mod and datamine problem.\n\nSources: Rockstar/Take-Two platform listings, Take-Two statements on PC importance, Take-Two's December 2026 copyright notices, GTA 5's mod and leak history.\n\n#Shorts #GTA6 #GTA6PC #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 PC", "GTA 6 news", "Rockstar Games", "Take-Two", "Shorts"],
+    "beats": [
+      {"say": "Why is there no PC version? Not laziness. Money.", "show": "WHY NO\nPC VERSION?"},
+      {"say": "Console first means two launches, two marketing waves, two rounds of full price sales.", "show": "TWO LAUNCHES,\nTWO PAYDAYS"},
+      {"say": "It also protects the console deals. Sony and Microsoft pay for marketing at this scale.", "show": "CONSOLE DEALS\nCOME FIRST"},
+      {"say": "A PC build also means mods and leaked assets in a week. Rockstar watched that with GTA five.", "show": "MODS AND LEAKS\nIN A WEEK"},
+      {"say": "Take-Two says PC matters more over time. Still no date, still no version.", "show": "PC MATTERS.\nJUST NOT YET."},
+      {"say": "It is not a delay. It is a business plan. Follow for when it changes.", "show": "IT'S A BUSINESS\nPLAN"}
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "channel": "mansi_wanders",
+  "fetched_at": "2026-12-23T20:34:25.752722Z",
+  "window_days": 28,
+  "videos": {
+    "oF18lCax9EA": {
+      "views": 35,
+      "estimatedMinutesWatched": 3,
+      "averageViewDuration": 8,
+      "averageViewPercentage": 53.94,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "0Z2Xm3Dtlgc": {
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 19,
+      "averageViewPercentage": 118.97,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "apYUCBcLdVM": {
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 12,
+      "averageViewPercentage": 87.57,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "subscribersGained": 0
+    }
+  },
+  "retention": {
+    "oF18lCax9EA": {
+      "points": [
+        {
+          "at": 0.01,
+          "watch_ratio": 1.2667
+        },
+        {
+          "at": 0.25,
+          "watch_ratio": 0.7333
+        },
+        {
+          "at": 0.5,
+          "watch_ratio": 0.4667
+        },
+        {
+          "at": 0.75,
+          "watch_ratio": 0.4
+        },
+        {
+          "at": 0.99,
+          "watch_ratio": 0.2
+        }
+      ]
+    }
+  }
+}

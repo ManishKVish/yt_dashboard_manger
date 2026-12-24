@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-23",
+  "uploads": 5,
+  "used": 8250,
+  "exhausted": false,
+  "detail": "",
+  "events": [
+    {
+      "at": "2026-12-23T15:50:11+00:00",
+      "kind": "upload",
+      "units": 1600,
+      "label": "sharper_daily/car_12_f1_monza.mp4"
+    },
+    {
+      "at": "2026-12-23T15:50:19+00:00",
+      "kind": "call",
+      "units": 50,
+      "label": "first_comment"
+    },
+    {
+      "at": "2026-12-23T15:50:19+00:00",
+      "kind": "upload",
+      "units": 1600,
+      "label": "gta6_central/patch_1003001_master.mp4"
+    },
+    {
+      "at": "2026-12-23T15:50:24+00:00",
+      "kind": "call",
+      "units": 50,
+      "label": "first_comment"
+    },
+    {
+      "at": "2026-12-23T15:50:24+00:00",
+      "kind": "upload",
+      "units": 1600,
+      "label": "mansi_wanders/mansi_palolem_slow_master.mp4"
+    },
+    {
+      "at": "2026-12-23T15:50:29+00:00",
+      "kind": "call",
+      "units": 50,
+      "label": "first_comment"
+    },
+    {
+      "at": "2026-12-23T15:51:08+00:00",
+      "kind": "upload",
+      "units": 1600,
+      "label": "sharper_daily/car_12_f1_monza_25d.mp4"
+    },
+    {
+      "at": "2026-12-23T15:51:16+00:00",
+      "kind": "call",
+      "units": 50,
+      "label": "first_comment"
+    },
+    {
+      "at": "2026-12-23T17:35:29+00:00",
+      "kind": "upload",
+      "units": 1600,
+      "label": "gta6_central/pc_where_is_it_master.mp4"
+    },
+    {
+      "at": "2026-12-23T17:35:57+00:00",
+      "kind": "call",
+      "units": 50,
+      "label": "first_comment"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-10",
+      "uploads": 5,
+      "used": 8450
+    },
+    {
+      "date": "2026-12-11",
+      "uploads": 3,
+      "used": 4800
+    },
+    {
+      "date": "2026-12-12",
+      "uploads": 3,
+      "used": 4950
+    },
+    {
+      "date": "2026-12-13",
+      "uploads": 6,
+      "used": 9900
+    },
+    {
+      "date": "2026-12-14",
+      "uploads": 4,
+      "used": 8850
+    },
+    {
+      "date": "2026-12-15",
+      "uploads": 1,
+      "used": 1650
+    },
+    {
+      "date": "2026-12-16",
+      "uploads": 3,
+      "used": 4950
+    },
+    {
+      "date": "2026-12-17",
+      "uploads": 1,
+      "used": 1650
+    },
+    {
+      "date": "2026-12-20",
+      "uploads": 1,
+      "used": 1600
+    },
+    {
+      "date": "2026-12-21",
+      "uploads": 1,
+      "used": 1600
+    }
+  ]
+}

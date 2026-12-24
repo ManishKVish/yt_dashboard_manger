@@ -1,0 +1,295 @@
+================================================================================
+TINY TUNES WORLD — COMPLETE & EXHAUSTIVE MASTER HANDOVER DOCUMENT
+================================================================================
+Channel Name: Tiny Tunes World
+Niche: Pixar 3D Animated Kids Nursery Rhymes, Educational Toddler Songs & Brain Puzzles
+VPS Environment: Windows Server (cloudbase-admin)
+Server Host Directory: C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator
+Date Created: November 20, 2026
+Status: Active Production Daemon Running (Port 5050)
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+1. Quick AI Onboarding Prompt (Copy-Paste for New Chat)
+2. Channel Identities, Official Handles & Profile URLs
+3. Complete Local Directory Layout & File Paths on this VPS
+4. Raw Credentials, API Keys, Tokens & Environment Settings (.env)
+5. Topic Queue System & 1,000 Topics Database
+6. Technical Architecture & Video Generation Engine
+7. Recent Video History & The Category Duplication Fix (Crucial Context)
+8. Multi-Platform Publishing Protocols (YouTube, Facebook, Instagram)
+9. Daily Automation Pacing & Scheduling Settings
+10. Ready-to-Run PowerShell & Command Prompt CLI Operations
+
+
+================================================================================
+1. QUICK AI ONBOARDING PROMPT (COPY-PASTE FOR NEW CHAT)
+================================================================================
+Paste this prompt into your new AI conversation window on this VPS:
+
+"You are the dedicated Lead AI Director for the automated kids 3D shorts 
+channel: 'Tiny Tunes World'. All production code, AI vocal synthesis engines, 
+video rendering pipelines, credentials, and 1,000-topic databases are already 
+installed and active on this VPS.
+
+Please read the complete Master Handover document located at:
+C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\TINY_TUNES_MASTER_HANDOVER.txt
+
+Confirm that you have reviewed the file, and summarize:
+1. All official handles and Page IDs (YouTube, Facebook, Instagram)
+2. The current topic queue position in topics_database.json (Next topic to produce)
+3. The exact locations of the 5 newly rendered unique topic videos in output/
+4. How to run dynamic_producer.py and manage the Port 5050 dashboard."
+
+
+================================================================================
+2. CHANNEL IDENTITIES, OFFICIAL HANDLES & PROFILE URLS
+================================================================================
+A. YOUTUBE:
+   - Channel Name: Tiny Tunes World
+   - Target Audience: Made for Kids (YouTube Kids & Shorts Shelf)
+   - Handle: @tinytunesworld
+   - OAuth Token File: C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\token.json
+   - Client Secrets File: C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\client_secret.json
+   - Privacy Default: "private" during test batches, "public" for automated distribution
+
+B. FACEBOOK:
+   - Page Name: Tiny Tunes World
+   - Page URL: https://www.facebook.com/profile.php?id=61596608284130
+   - Page ID (Node ID): 1441643909035205
+   - Profile ID: 61596608284130
+   - Page Category: Entertainment / Kids & Nursery Songs
+
+C. INSTAGRAM:
+   - Account Name: Tiny Tunes World
+   - Username: tiny_tunes_world_official
+   - Target Handle: @tiny_tunes_world_official
+   - Instagram Professional Account ID: 17841468458303215
+   - Linked to Facebook Page ID: 1441643909035205
+
+
+================================================================================
+3. COMPLETE LOCAL DIRECTORY LAYOUT & FILE PATHS ON THIS VPS
+================================================================================
+Root Project Directory:
+C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\
+
+Subdirectories:
+├── assets\               -> Brand watermarks, static sound effects, badges, logos
+├── cache\                -> Cached topic background images & AI assets
+├── output\               -> All rendered 1080x1920 MP4 video shorts
+│   └── thumbnails\       -> 1080x1920 custom branded thumbnail JPGs
+├── temp\                 -> Intermediate vocal WAVs, mixed AACs, and ASS subtitle files
+└── chrome_cookie_sync\   -> Chrome browser session sync and cookies backup
+
+Key Production Files:
+- dynamic_producer.py     -> Truly topic-aware 2.5D Pixar 3D animated production engine
+- motion_engine.py        -> Multi-plane parallax camera and Ken Burns motion engine
+- topic_queue_manager.py  -> Database cursor maintaining sequential memory through 1,000 topics
+- topics_database.json    -> 1,000 curated, categorized kids topics with viral hooks & lyrics
+- config.json             -> Queue position, schedule timings, active publishing destinations
+- history.json            -> Full historical record of all published videos and URLs
+- web_server.py           -> Web Studio Dashboard on Port 5050 (http://localhost:5050)
+- multi_publisher.py      -> Multi-platform API publisher (YouTube, Facebook, Instagram)
+- upload_meta_batch.py    -> Batch publisher for Facebook Reels & Instagram Reels
+- .env                    -> Master environment file containing all API keys and secrets
+- token.json              -> Google YouTube Data API v3 OAuth access and refresh tokens
+
+
+================================================================================
+4. RAW CREDENTIALS, API KEYS, TOKENS & ENVIRONMENT SETTINGS (.env)
+================================================================================
+File Location:
+C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\.env
+
+--------------------------------------------------------------------------------
+GEMINI_API_KEY="AIzaSyAFp-UL6IN9ZyFXS2XUp7SG7Rhg5m-Dk00"
+REPLICATE_API_TOKEN="r8_REDACTED_SEE_ENV"
+YOUTUBE_CLIENT_SECRET_FILE="client_secret.json"
+YOUTUBE_MADE_FOR_KIDS=true
+YOUTUBE_PRIVACY_STATUS="private"
+CHANNEL_NAME="Tiny Tunes World"
+CHANNEL_HANDLE="@tinytunesworld"
+TARGET_KEYWORDS="nursery rhymes for toddlers, kids cartoon songs, animal songs for children, baby learning tunes"
+
+FACEBOOK_PAGE_ID="1441643909035205"
+FACEBOOK_PROFILE_ID="61596608284130"
+INSTAGRAM_ACCOUNT_ID="17841468458303215"
+INSTAGRAM_USERNAME="tiny_tunes_world_official"
+
+META_ACCESS_TOKEN="EAAYtTjwtTKMBTH4CJDFdaSkZAjrWHTswaUIvJiYWi7AWcFaeGKNoBKnGzkiLzokp4XZAsNznuQMSmGapZBJigFQqkGWxn3ZAyv5MVQATmETC6s01XWgg0bKSEkdK9YqllPZAZCR5ZCS9vhTXCPtMtcVMKlKZByGZAmc4cIyf8izrZB9RKlWirKm2ZBxLUYgi6nFw5O4CrdZBcGd9tQBkWdz3EF2ua7xEpYBpQxqYGawaxaYlC36PLkH5UjaDWW282ogZD"
+--------------------------------------------------------------------------------
+
+
+================================================================================
+5. TOPIC QUEUE SYSTEM & 1,000 TOPICS DATABASE
+================================================================================
+Database Location:
+C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\topics_database.json
+
+Total Topics: 1,000 Topics structured with:
+- id: Sequential integer (1 to 1000)
+- topic: Original search term / rhyme phrase
+- clean_topic: Title-cased display title
+- category: Category classification
+- hook: Viral toddler engagement hook line
+- lyrics: Authentic song lyrics
+- tags: SEO tags and hashtags
+
+Categories:
+1. Classic Nursery Rhymes (Wheels on Bus, 5 Monkeys, Twinkle Twinkle, Old MacDonald, etc.)
+2. Numbers & Counting (1 to 10, 1 to 20, Counting farm animals, balloons, dinosaurs)
+3. ABCs & Phonics (Alphabet songs, phonics sounds, letter tracing adventures)
+4. Dinosaurs & Animals (Farm animals, jungle safari, baby shark, ocean creatures)
+5. Vehicles & Construction (Buses, trains, fire engines, monster trucks, airplanes)
+6. Toddler Routines & Healthy Habits (Brushing teeth, wash hands, clean up toys, potty victory)
+7. Movement, Dance & Brain Games (Freeze dance, jump jump, clap hands, floor is lava)
+
+Queue Memory (config.json):
+"topic_queue": {
+  "current_index": 6,
+  "total_posted": 5,
+  "last_posted_topic_id": 5,
+  "last_posted_title": "Baa Baa Black Sheep Have You Any Wool! 🎶🐑 #TinyTunesWorld",
+  "last_posted_time_ist": "2026-11-20 02:13 PM IST"
+}
+
+Next Topic to Produce:
+Topic #6: "Humpty Dumpty Sat on a Wall" (or as scheduled in queue)
+
+
+================================================================================
+6. TECHNICAL ARCHITECTURE & VIDEO GENERATION ENGINE
+================================================================================
+A. Vocal Synthesis (edge-tts):
+   - Package: `edge-tts` (Microsoft Neural Voice Engine)
+   - Selected Voice: `en-US-AnaNeural` (Childish, sweet, high-clarity toddler voice)
+   - Vocal Modulation: `rate="+6%"`, `pitch="+4Hz"`
+   - Output: 44.1 kHz stereo uncompressed WAV
+
+B. Soundtrack Mixing (FFmpeg):
+   - Background music tracks located in `C:\Users\cloudbase-admin\.gemini\antigravity\scratch\`:
+     `numbers_music.wav` & `twinkle_music.wav`
+   - Filter Graph:
+     `[0:a]volume=1.3[v];[1:a]volume=0.25[m];[v][m]amix=inputs=2:duration=first[a]`
+   - Vocal prominence: Child voice boosted to 130%, background music ducked to 25%.
+
+C. 2.5D Parallax Motion Engine (motion_engine.py):
+   - Translates static 3D Pixar images into cinematic video:
+     - Foreground character subtle pulse & zoom
+     - Background slow Ken Burns panning & depth parallax
+     - 1080x1920 vertical canvas at 30.00 FPS
+
+D. Dynamic Subtitles:
+   - Synchronized ASS (Advanced SubStation Alpha) subtitle files.
+   - Styling: Arial Black 50pt, yellow primary text with dark contrast outline.
+   - Branded top banner: "TINY TUNES WORLD"
+   - Branded footer: "SUBSCRIBE TO @TINYTUNESWORLD"
+
+
+================================================================================
+7. RECENT VIDEO STATUS & THE CATEGORY DUPLICATION FIX
+================================================================================
+CRITICAL CONTEXT FOR INCOMING AI:
+Earlier today, an automated test batch uploaded 5 videos to YouTube:
+#1 Wheels on the Bus: https://youtube.com/shorts/otxqxnJDYPU
+#2 Five Little Monkeys: https://youtube.com/shorts/AANhz3p6glk
+#3 Twinkle Twinkle Little Star: https://youtube.com/shorts/CkX1bo8ckCk
+#4 Old MacDonald Had a Farm: https://youtube.com/shorts/s9neBxRNE7E
+#5 Baa Baa Black Sheep: https://youtube.com/shorts/OIr8q2U5h7U
+
+WHAT WENT WRONG:
+An old category fallback in `test_dynamic_producer.py` had mapped all "Classic Nursery Rhymes"
+to the same 4 monkey images. Therefore, all 5 videos uploaded with the Five Little Monkeys
+video file while displaying different titles.
+
+HOW IT WAS FIXED:
+We completely rebuilt `dynamic_producer.py` to use dedicated, topic-specific 3D visuals.
+All 5 unique videos were re-rendered and are staged in `output/`:
+1. [output\tinytunes_1_1795163674.mp4] -> 3D Yellow School Bus driving through town + real lyrics
+2. [output\tinytunes_2_1795163974.mp4] -> 3D Monkeys jumping on bed & doctor owl + real lyrics
+3. [output\tinytunes_3_1795164012.mp4] -> 3D Night bedroom, golden stars & moon lullaby
+4. [output\tinytunes_4_1795163734.mp4] -> 3D Red barn, smiling cows, tractor & farm animals
+5. [output\tinytunes_5_1795163797.mp4] -> 3D Green pasture, fluffy black sheep & wool sacks
+
+YOUTUBE QUOTA STATUS:
+When we attempted to upload the corrected videos, YouTube API returned:
+`HttpError 400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.`
+This 24-hour limit resets on a rolling window. Once cleared, publish the 5 new unique videos,
+and set the old duplicate monkey videos on YouTube to private or delete them.
+
+
+================================================================================
+8. MULTI-PLATFORM PUBLISHING PROTOCOLS
+================================================================================
+A. YouTube Shorts:
+   - Module: `from pipeline import upload_to_youtube`
+   - Parameters: video_path, title, description, tags, categoryId="27" (Education), madeForKids=True
+   - Requires valid token.json
+
+B. Facebook Reels:
+   - Graph API endpoint: `https://graph.facebook.com/v21.0/{page_id}/video_reels`
+   - Three-phase protocol:
+     1. Init: `upload_phase=start` -> returns `video_id` and `upload_url`
+     2. Transfer: POST binary bytes to `upload_url` with header `offset=0`
+     3. Finish: `upload_phase=finish` with `video_state=PUBLISHED` & `description`
+
+C. Instagram Reels:
+   - Graph API endpoint: `https://graph.facebook.com/v21.0/{ig_user_id}/media`
+   - Two-phase protocol:
+     1. Container: `media_type=REELS`, `video_url=...`, `caption=...`
+     2. Publish: `https://graph.facebook.com/v21.0/{ig_user_id}/media_publish` with `creation_id`
+
+
+================================================================================
+9. DAILY AUTOMATION PACING & SCHEDULING SETTINGS
+================================================================================
+File: `config.json`
+```json
+{
+  "production_mode": "2.5d",
+  "destinations": {
+    "youtube": true,
+    "facebook": true,
+    "instagram": true,
+    "youtube_privacy": "private"
+  },
+  "schedule": {
+    "active": true,
+    "batch_size": 1,
+    "daily_count": 2,
+    "slots_ist": [
+      "09:30",
+      "19:30"
+    ]
+  }
+}
+```
+Pacing Rules:
+- Never dump 5+ videos at once (triggers spam suppression filters).
+- Post 1 video at 09:30 AM IST (Europe morning & Asia midday peak).
+- Post 1 video at 07:30 PM IST (US morning & Europe evening rush).
+
+
+================================================================================
+10. READY-TO-RUN CLI COMMANDS ON THIS VPS
+================================================================================
+1. Check if Tiny Tunes Web Server is running:
+   Get-Process python
+
+2. Launch Web Server Dashboard (Port 5050):
+   python "C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\web_server.py"
+
+3. Manually produce a single video for a specific topic ID (e.g. Topic 6):
+   python "C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\dynamic_producer.py" --topic-id 6
+
+4. Publish the 5 newly corrected videos to Facebook & Instagram:
+   python "C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\upload_meta_batch.py"
+
+5. Publish the 5 newly corrected videos to YouTube (after 24h quota reset):
+   python "C:\Users\cloudbase-admin\.gemini\antigravity\scratch\kids-shorts-automator\upload_corrected_5.py"
+
+================================================================================
+END OF MASTER HANDOVER DOCUMENT
+================================================================================

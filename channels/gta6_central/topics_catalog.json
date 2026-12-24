@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "slug": "gta6_earnings_record",
+    "title": "GTA 6 Shatters All Launch Records ($3.79B Day 1)",
+    "hook": "GTA 6 SHATTERS RECORDS!",
+    "yt_title": "GTA 6 Breaks Every World Record! 💰 $3.79B Day One Mania #Shorts",
+    "description": "Grand Theft Auto VI has officially shattered every entertainment launch record in history with $3.79 Billion in day one sales! 🌆🎮\n\nAre you ready for Vice City? Drop your thoughts below!\n\n#GTA6 #GrandTheftAuto #ViceCity #RockstarGames #GamingNews #Shorts #Reels",
+    "tags": ["GTA6", "GrandTheftAuto", "ViceCity", "RockstarGames", "GamingNews", "GamingClips", "Shorts"],
+    "song_lyrics": "##\nVice City neon shining in the night!\nThree point seven billion dollars shining bright!\nJason and Lucia running through the streets!\nRockstar Games giving everyone their treats!\n##",
+    "scenes": [
+      {
+        "text": "Vice City neon shining in the night!",
+        "prompt": "GTA 6 Vice City night skyline with neon pink and cyan lights, luxury supercar speeding down Ocean Drive, 9:16 portrait"
+      },
+      {
+        "text": "Three point seven billion dollars shining bright!",
+        "prompt": "Massive stack of money and gold coins in Vice City bank vault, cinematic lighting, 9:16 portrait"
+      },
+      {
+        "text": "Jason and Lucia running through the streets!",
+        "prompt": "Jason and Lucia looking at Miami Vice City skyline from a skyscraper balcony at sunset, 9:16 portrait"
+      },
+      {
+        "text": "Rockstar Games giving everyone their treats!",
+        "prompt": "Grand Theft Auto VI victory celebration with fireworks over Vice City beach, 9:16 portrait"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "gta6_map_leak",
+    "title": "GTA 6 Vice City Map Is 3x Bigger Than Los Santos!",
+    "hook": "THE MAP IS MASSIVE!",
+    "yt_title": "GTA 6 Map Size Revealed! 🗺️ 3X Bigger Than GTA 5! #Shorts",
+    "description": "The official state of Leonida map in GTA 6 is three times larger than Los Santos! From Vice City to the deep Everglades swamps. 🗺️🌴\n\nWhich area are you exploring first? Comment below!\n\n#GTA6 #GTA6Map #ViceCity #Leonida #GamingCommunity #Shorts #Reels",
+    "tags": ["GTA6", "GTA6Map", "ViceCity", "LosSantos", "RockstarGames", "Gaming", "Shorts"],
+    "song_lyrics": "##\nThree times bigger than the city of Los Santos!\nExplore the keys and ride across the coast!\nFrom neon skyscrapers to the swampy bay!\nGTA Six is taking all our breath away!\n##",
+    "scenes": [
+      {
+        "text": "Three times bigger than the city of Los Santos!",
+        "prompt": "Massive 3D satellite map of Vice City state of Leonida with glowing highways, 9:16 portrait"
+      },
+      {
+        "text": "Explore the keys and ride across the coast!",
+        "prompt": "Everglades swamp in GTA 6 with airboats and wild alligators, hyper realistic, 9:16 portrait"
+      },
+      {
+        "text": "From neon skyscrapers to the swampy bay!",
+        "prompt": "Downtown Vice City packed street with pedestrians and neon palm trees, 9:16 portrait"
+      },
+      {
+        "text": "GTA Six is taking all our breath away!",
+        "prompt": "GTA 6 helicopter shot overlooking ocean drive beach strip at sunset, 9:16 portrait"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "gta6_nextgen_physics",
+    "title": "GTA 6 Next-Gen Physics That Will Blow Your Mind!",
+    "hook": "NEXT-GEN PHYSICS!",
+    "yt_title": "GTA 6 Next-Gen Physics Are UNREAL! 🚗💥 Mind-Blowing Details #Shorts",
+    "description": "Rockstar has pushed physics to a whole new dimension in GTA 6! Water simulation, dynamic vehicle deformation, and realistic cloth physics. 🚗🌊\n\nSubscribe for daily GTA 6 news and leaks!\n\n#GTA6 #GTA6Physics #NextGenGaming #ViceCity #RockstarGames #Shorts #Reels",
+    "tags": ["GTA6", "GTA6Physics", "NextGen", "GamingNews", "RockstarGames", "GamingClips", "Shorts"],
+    "song_lyrics": "##\nWater ripples dynamic on the ocean shore!\nCar crashes smash like nothing seen before!\nClothes getting wet in the Miami rain!\nRockstar innovation driving everyone insane!\n##",
+    "scenes": [
+      {
+        "text": "Water ripples dynamic on the ocean shore!",
+        "prompt": "Dynamic volumetric ocean wave physics rolling onto Vice City white sand beach, 9:16 portrait"
+      },
+      {
+        "text": "Car crashes smash like nothing seen before!",
+        "prompt": "Ultra realistic car crash damage physics in GTA 6 with flying glass particles, 9:16 portrait"
+      },
+      {
+        "text": "Clothes getting wet in the Miami rain!",
+        "prompt": "Character clothes getting wet and drying dynamically in Miami tropical sun, 9:16 portrait"
+      },
+      {
+        "text": "Rockstar innovation driving everyone insane!",
+        "prompt": "GTA 6 cinematic logo floating over hyper-detailed city traffic at dusk, 9:16 portrait"
+      }
+    ]
+  }
+]

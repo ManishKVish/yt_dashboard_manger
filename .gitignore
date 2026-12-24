@@ -1,0 +1,47 @@
+# Secrets & Credentials (NEVER COMMIT)
+.env
+.env.*
+channels/*/.env
+channels/*/token.json*
+channels/*/client_secret*.json
+*token*.json
+*token*.pickle
+*client_secret*
+cookies*.txt
+*.pem
+*.key
+
+# Databases, State & Runtime Logs
+*.db
+*.sqlite
+*.bak*
+state/
+logs/
+temp/
+records/
+freebuff_bridge/gta6_producer_*.log
+
+# Media & Large Binaries
+output/
+assets/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Rust & Python Build Artifacts
+rust_tinytunes_anim/target/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/

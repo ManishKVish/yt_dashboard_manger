@@ -1,0 +1,431 @@
+{
+  "channel": "tinytunes",
+  "fetched_at": "2026-12-23T20:34:29.569561Z",
+  "window_days": 28,
+  "videos": {
+    "v7HVw_IzGGw": {
+      "views": 10,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 16,
+      "averageViewPercentage": 53.02,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "iLznF_HBmBA": {
+      "views": 6,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 7,
+      "averageViewPercentage": 19.7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "kFD_5u0lXAI": {
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "AsuQXMJHkxU": {
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 36.39,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "YKi-U0Lz66o": {
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 5,
+      "averageViewPercentage": 10,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "kq-j8m83fbw": {
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 7,
+      "averageViewPercentage": 23.27,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "a0FjGGy2ZgQ": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "hdyCEa7Hk88": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 12,
+      "averageViewPercentage": 39.84,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "qr0dUChJQH8": {
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 8,
+      "averageViewPercentage": 26.56,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "FisRimpe-d8": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "Pj_JT86TUe4": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "aRTHBRECp1A": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "uCJYDypOBDw": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    "wjIVfHRcX5k": {
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0
+    }
+  },
+  "meta": {
+    "source": "graph-v21",
+    "as_of": "2026-12-23T20:35:38.443723Z",
+    "window_days": 28,
+    "items": {
+      "vid_letter_a_flow": {
+        "title": "A is for Apple, Aeroplane, Alligator, Astronaut! 🍎✈️🐊👩‍🚀 #Shorts",
+        "published_at": "2026-12-09T09:36:07.850355Z",
+        "cta": {
+          "instagram": false,
+          "facebook": false
+        },
+        "instagram": {
+          "id": "18069119624788264",
+          "as_of": "2026-12-23T20:35:17.583859Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "views": 107
+        },
+        "facebook": {
+          "id": "1694856939056074",
+          "as_of": "2026-12-23T20:35:18.672686Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_s": {
+        "title": "Letter S Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-12-05T11:24:51.167123Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "18164862910498902",
+          "as_of": "2026-12-23T20:35:19.821169Z",
+          "saved": 1,
+          "shares": 0,
+          "total_interactions": 3,
+          "views": 59
+        },
+        "facebook": {
+          "id": "1538641638090917",
+          "as_of": "2026-12-23T20:35:21.288532Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_squirrel_acorn": {
+        "title": "Cute Squirrels Song for Toddlers! 🐿️ 3D Nursery Rhyme #Shorts",
+        "published_at": "2026-11-29T11:00:14.985977Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "18141932717506143",
+          "as_of": "2026-12-23T20:35:22.501776Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "views": 59
+        },
+        "facebook": {
+          "id": "1149983784054398",
+          "as_of": "2026-12-23T20:35:23.517782Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_f": {
+        "title": "Letter F Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-28T13:47:31.047047Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "facebook": {
+          "id": "1017261031436998",
+          "as_of": "2026-12-23T20:35:25.353482Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_e": {
+        "title": "Letter E Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-28T13:41:19.432875Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "17919465381517523",
+          "as_of": "2026-12-23T20:35:26.505969Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "views": 94
+        },
+        "facebook": {
+          "id": "2363893014426989",
+          "as_of": "2026-12-23T20:35:27.601005Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_d": {
+        "title": "Letter D Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-28T13:35:06.418136Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "18044331830850035",
+          "as_of": "2026-12-23T20:35:28.645319Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "views": 37
+        },
+        "facebook": {
+          "id": "29332467183090056",
+          "as_of": "2026-12-23T20:35:29.778044Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_b": {
+        "title": "Letter B Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-27T13:00:48.096088Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "17881624446568245",
+          "as_of": "2026-12-23T20:35:31.095931Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 1,
+          "views": 76
+        },
+        "facebook": {
+          "id": "1015123654999399",
+          "as_of": "2026-12-23T20:35:32.099826Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_c": {
+        "title": "Letter C Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-27T12:59:13.230888Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "18401975290204344",
+          "as_of": "2026-12-23T20:35:33.294356Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 3,
+          "views": 94
+        },
+        "facebook": {
+          "id": "4255883451208827",
+          "as_of": "2026-12-23T20:35:34.351691Z",
+          "post_video_followers": 0
+        }
+      },
+      "vid_letter_a": {
+        "title": "Letter A Phonics Song for Toddlers! 🎵 Learn ABC #Shorts",
+        "published_at": "2026-11-27T12:40:28.526052Z",
+        "cta": {
+          "instagram": true,
+          "facebook": true
+        },
+        "instagram": {
+          "id": "18121285820470151",
+          "as_of": "2026-12-23T20:35:35.337959Z",
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 0,
+          "views": 120
+        },
+        "facebook": {
+          "id": "1126293677071351",
+          "as_of": "2026-12-23T20:35:36.416053Z",
+          "post_video_followers": 0
+        }
+      }
+    },
+    "follows": {
+      "instagram": {
+        "metric": "follows_and_unfollows",
+        "values": {},
+        "since": 1795638916,
+        "as_of": "2026-12-23T20:35:37.509026Z"
+      },
+      "facebook": {
+        "metric": "page_daily_follows_unique",
+        "days": {
+          "2026-11-27": 12,
+          "2026-11-28": 12,
+          "2026-11-29": 14,
+          "2026-11-30": 15,
+          "2026-12-01": 15,
+          "2026-12-02": 15,
+          "2026-12-03": 16,
+          "2026-12-04": 17,
+          "2026-12-05": 16,
+          "2026-12-06": 16,
+          "2026-12-07": 15,
+          "2026-12-08": 16,
+          "2026-12-09": 17,
+          "2026-12-10": 18,
+          "2026-12-11": 18,
+          "2026-12-12": 18,
+          "2026-12-13": 19,
+          "2026-12-14": 20,
+          "2026-12-15": 20,
+          "2026-12-16": 20,
+          "2026-12-17": 20,
+          "2026-12-18": 20,
+          "2026-12-19": 21,
+          "2026-12-20": 21,
+          "2026-12-21": 22,
+          "2026-12-22": 23,
+          "2026-12-23": 23,
+          "2026-12-24": 23
+        },
+        "total_follows": 23,
+        "since": 1795638916,
+        "as_of": "2026-12-23T20:35:38.441920Z"
+      }
+    },
+    "summary": {
+      "as_of": "2026-12-23T20:35:38.443723Z",
+      "items": 17,
+      "instagram": {
+        "items": 8,
+        "saved": 1,
+        "shares": 0,
+        "views": 646,
+        "avg_saved": 0.12,
+        "avg_shares": 0.0
+      },
+      "facebook": {
+        "items": 9,
+        "follows": 0,
+        "shares_and_comments": 0,
+        "avg_follows": 0.0,
+        "avg_shares_and_comments": 0.0
+      },
+      "split_by_ask": {
+        "with_ask": {
+          "instagram": {
+            "items": 7,
+            "avg_saved": 0.14,
+            "avg_shares": 0.0,
+            "avg_views": 77.0
+          },
+          "facebook": {
+            "items": 8,
+            "avg_follows": 0.0,
+            "avg_shares_and_comments": 0.0
+          }
+        },
+        "no_ask": {
+          "instagram": {
+            "items": 1,
+            "avg_saved": 0.0,
+            "avg_shares": 0.0,
+            "avg_views": 107.0
+          },
+          "facebook": {
+            "items": 1,
+            "avg_follows": 0.0,
+            "avg_shares_and_comments": 0.0
+          }
+        }
+      }
+    },
+    "notes": [
+      "Instagram reports no follows per Reel; the account figure is in meta.follows.",
+      "Facebook has no saves metric, and its per-Reel share count comes bundled with comments in post_video_social_actions.",
+      "Meta insights can lag by up to 48 hours, so a fresh item can report nothing."
+    ]
+  }
+}
