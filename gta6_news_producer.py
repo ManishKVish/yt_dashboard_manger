@@ -332,7 +332,7 @@ def build_brand_overlay(out_png: Path, kicker: str) -> Path:
 def _pick_broll(item: dict) -> Path | None:
     if item.get("broll") and Path(item["broll"]).exists():
         return Path(item["broll"])
-    clips_dir = BASE_DIR / "assets" / "gta6_clips"
+    clips_dir = Path(__file__).resolve().parent / "assets" / "gta6_clips"
     if clips_dir.exists():
         clips = sorted(clips_dir.glob("*.mp4"))
         if clips:
