@@ -100,8 +100,16 @@ def _channel_id(ch: str) -> str:
 
 
 def find_job(svc) -> dict | None:
-    jobs = svc.jobs().list().execute().get("jobs") or []
-    return next((j for j in jobs if j.get("reportTypeId") == REPORT_TYPE), None)
+    import time
+    for attempt, wait_s in enumerate((2, 6, 15, 0)):
+        try:
+            jobs = svc.jobs().list().execute().get("jobs") or []
+            return next((j for j in jobs if j.get("reportTypeId") == REPORT_TYPE), None)
+        except Exception as e:
+            if ("429" in str(e) or "Quota" in str(e)) and wait_s > 0:
+                time.sleep(wait_s)
+                continue
+            raise
 
 
 def list_reports(svc, job_id: str) -> list[dict]:
@@ -151,7 +159,7 @@ def aggregate_by_day(rows: list[dict]) -> dict[str, dict[str, dict]]:
     days: dict[str, dict[str, dict]] = {}
     for row in rows:
         vid = (row.get("video_id") or "").strip()
-        day = (row.get("date") or "").strip()
+        day = _norm_day(row.get("date") or "")
         if not vid or not day:
             continue
         imp = _float(row.get(IMPR)) or 0.0
@@ -183,10 +191,18 @@ def totals_from_days(day_map: dict[str, dict]) -> dict[str, dict]:
     }
 
 
+def _norm_day(raw: str) -> str:
+    """Reporting API CSV dates are YYYYMMDD; the rest of the tool uses YYYY-MM-DD."""
+    s = (raw or "").strip()
+    if len(s) == 8 and s.isdigit():
+        return f"{s[0:4]}-{s[4:6]}-{s[6:8]}"
+    return s
+
+
 def _in_window_date(day: str, days: int) -> bool:
     try:
         cutoff = datetime.now(timezone.utc).date().toordinal() - days
-        return datetime.strptime(day, "%Y-%m-%d").date().toordinal() > cutoff
+        return datetime.strptime(_norm_day(day), "%Y-%m-%d").date().toordinal() > cutoff
     except ValueError:
         return False
 

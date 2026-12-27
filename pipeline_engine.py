@@ -641,6 +641,25 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
         # Unified 3-platform eye-catching thumbnail + t=0 cover enforcement
         video_path = Path(video_path)
+        # Pre-upload media validation (general gate for every channel/platform)
+        try:
+            from reliability import media as _rel_media, gate as _rel_gate
+            _m_ok, _m_problems = _rel_media.validate(video_path)
+            if not _m_ok:
+                _err_str = "INVALID_MEDIA: " + "; ".join(_m_problems or ["corrupt or unreadable media"])
+                for _p, _on in (platforms or {}).items():
+                    if _on:
+                        self.last_errors[_p] = _err_str
+                try:
+                    _rel_gate.record_publish(
+                        channel=channel_id, results=results,
+                        errors=self.last_errors, platforms=platforms,
+                        video_path=video_path)
+                except Exception:
+                    pass
+                raise ValueError(f"Media validation failed for {video_path.name}: {_err_str}")
+        except ImportError:
+            pass
         upload_video_path = video_path
         final_thumb = Path(thumbnail_path) if thumbnail_path else None
         try:
@@ -865,8 +884,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if upload_video_path != video_path and upload_video_path.name.endswith("_3plat_cover.mp4"):
             try:
                 upload_video_path.unlink(missing_ok=True)
-            except Exception:
-                pass
+            except Exception as _ue:
+                print(f"    ⚠️ Temp cover cleanup warning ({upload_video_path.name}): {_ue}")
 
         # One record for the reliability layer: one job per platform, so a
         # Facebook success stays a success when Instagram fails. Never raises.
@@ -1401,8 +1420,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 db = json.loads(DB_FILE.read_text(encoding="utf-8"))
             except Exception:
                 db = []
+        from datetime import datetime, timezone
         db.append({
-            "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
             "file": filename,
             "title": title,
             "results": results

@@ -671,10 +671,9 @@ def _run_daily_post_inner(slot: dict = None, force: bool = False):
         if not item:
             msg = f"No SCHEDULED items in [{ch}] queue"
             print(f"  ⚠️  {msg}")
-            run_log["errors"].append({"channel": ch, "error": msg})
             # An empty queue is not a publish failure — preflight already flags it,
             # and pausing the channel would hide the real cause.
-            channel_results[ch] = False
+            continue
             continue
 
         vid_path = Path(item.get("video_path", ""))
