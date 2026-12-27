@@ -234,15 +234,29 @@ def ingest(ch: str, mode: str = "read", days: int = 28) -> dict:
     info: dict = {"channel": ch, "job_id": None, "reports": 0, "new": 0,
                   "rows": 0, "videos": 0, "days": 0}
 
-    job = find_job(svc)
+    job_cache = CHANNELS_DIR / ch / "yt_reach_job.json"
+    job = None
+    if mode != "setup" and job_cache.exists():
+        try:
+            cached = json.loads(job_cache.read_text(encoding="utf-8"))
+            if cached.get("id"):
+                job = cached
+        except Exception:
+            job = None
     if job is None:
-        if mode != "setup":
-            info["note"] = "no reach job yet - run `python yt_reach.py --setup` once"
-            return info
-        job = svc.jobs().create(
-            body={"reportTypeId": REPORT_TYPE, "name": f"reach_basic_{ch}"}
-        ).execute()
-        info["created"] = True
+        job = find_job(svc)
+        if job is None:
+            if mode != "setup":
+                info["note"] = "no reach job yet - run `python yt_reach.py --setup` once"
+                return info
+            job = svc.jobs().create(
+                body={"reportTypeId": REPORT_TYPE, "name": f"reach_basic_{ch}"}
+            ).execute()
+            info["created"] = True
+        try:
+            job_cache.write_text(json.dumps({"id": job.get("id"), "reportTypeId": job.get("reportTypeId", REPORT_TYPE)}, indent=2), encoding="utf-8")
+        except Exception:
+            pass
     info["job_id"] = job.get("id")
 
     reports = list_reports(svc, job["id"])

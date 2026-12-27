@@ -2625,6 +2625,8 @@ def stream_video(filename):
 def stream_thumb(filename):
     for cand in [
         OUTPUT_DIR / "thumbnails" / filename,
+        OUTPUT_DIR / "tinytunes" / "numbers" / filename,
+        OUTPUT_DIR / "tinytunes" / filename,
         OUTPUT_DIR / filename,
         Path(r"C:\Users\cloudbase-admin\.gemini\antigravity\scratch\motion_puzzles\v3_final_30s") / filename,
         Path(r"C:\Users\cloudbase-admin\.gemini\antigravity\scratch\motion_puzzles\batch_car_01") / filename,
@@ -3306,9 +3308,15 @@ def login_board_page():
     return LOGIN_BOARD_HTML
 
 
+_LOGINS_CACHE = {"ts": 0.0, "data": None}
+
+
 @app.route("/api/logins/status")
 def api_logins_status():
     """State of every saved login, for the Logins tab. No token value is returned."""
+    import time as _t
+    if not request.args.get("refresh") and _LOGINS_CACHE["data"] is not None and (_t.time() - _LOGINS_CACHE["ts"]) < 60:
+        return jsonify(_LOGINS_CACHE["data"])
     root_env = _read_env_dict(BASE_DIR / ".env")
     app_id = (root_env.get("META_APP_ID") or "").strip()
     app_secret = (root_env.get("META_APP_SECRET") or "").strip()
@@ -3366,7 +3374,10 @@ def api_logins_status():
             except Exception as e:
                 row["meta"] = {"ok": False, "missing": [], "error": str(e)[:80]}
         rows.append(row)
-    return jsonify({"ok": True, "channels": rows})
+    payload = {"ok": True, "channels": rows}
+    _LOGINS_CACHE["ts"] = _t.time()
+    _LOGINS_CACHE["data"] = payload
+    return jsonify(payload)
 
 
 def _meta_page_probe():

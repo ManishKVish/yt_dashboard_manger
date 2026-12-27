@@ -612,6 +612,13 @@ def _run_daily_post_inner(slot: dict = None, force: bool = False):
     # this, a dead token spends one attempt per channel and writes failure records
     # that look like content problems. The run is not marked as done, so pasting a
     # fresh token and running again is safe.
+    # Sweep any stale temp cover copies left behind by previous Windows handle locks
+    for _stale in (ROOT / "output").rglob("*_3plat_cover.mp4"):
+        try:
+            _stale.unlink(missing_ok=True)
+        except Exception:
+            pass
+
     meta_ok, meta_line = meta_readiness()
     print(f"  {'✅' if meta_ok else '⛔'}  Preflight: {meta_line}")
     if not meta_ok:

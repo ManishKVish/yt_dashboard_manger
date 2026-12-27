@@ -81,6 +81,22 @@ class SnapshotTest(unittest.TestCase):
         hist = json.loads((tmp / "hist.json").read_text(encoding="utf-8"))
         self.assertEqual(len(hist["entries"]), 1)
 
+    def test_publish_video_handles_dict_media_validate(self):
+        from unittest.mock import patch
+        import pipeline_engine
+        pipe = pipeline_engine.KidsShortsPipeline()
+        pipe.channel_dir = pipeline_engine.Path("channels/sharper_daily")
+        with patch("reliability.media.validate", return_value={"ok": False, "problems": ["bad_header"]}), \
+             patch("reliability.gate.blocked_platforms", return_value={}), \
+             patch("reliability.gate.record_publish"):
+            with self.assertRaises(ValueError) as ctx:
+                pipe.publish_video(
+                    "dummy.mp4", "Test", "Desc", ["tag"],
+                    platforms={"youtube": True, "facebook": False, "instagram": False, "telegram": False},
+                    channel_id="sharper_daily",
+                )
+        self.assertIn("bad_header", str(ctx.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

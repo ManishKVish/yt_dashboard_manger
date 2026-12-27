@@ -721,8 +721,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     media = MediaFileUpload(str(upload_video_path), chunksize=-1, resumable=True, mimetype="video/mp4")
                     req = yt.videos().insert(part=",".join(body.keys()), body=body, media_body=media)
                     res = None
-                    while res is None:
-                        _, res = req.next_chunk()
+                    try:
+                        while res is None:
+                            _, res = req.next_chunk()
+                    finally:
+                        try:
+                            if getattr(media, "_fd", None) is not None:
+                                media._fd.close()
+                        except Exception:
+                            pass
                     vid_id = res["id"]
                     url = f"https://youtube.com/shorts/{vid_id}"
                     results["youtube"] = {"id": vid_id, "url": url}
@@ -884,10 +891,19 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
         # Clean up temporary t=0.0s baked cover copy (B16)
         if upload_video_path != video_path and upload_video_path.name.endswith("_3plat_cover.mp4"):
-            try:
-                upload_video_path.unlink(missing_ok=True)
-            except Exception as _ue:
-                print(f"    ⚠️ Temp cover cleanup warning ({upload_video_path.name}): {_ue}")
+            import gc, time as _t
+            gc.collect()
+            _last_ue = None
+            for _wait in (0.5, 1.5, 3.0):
+                try:
+                    upload_video_path.unlink(missing_ok=True)
+                    _last_ue = None
+                    break
+                except Exception as _ue:
+                    _last_ue = _ue
+                    _t.sleep(_wait)
+            if _last_ue is not None:
+                print(f"    ⚠️ Temp cover cleanup warning ({upload_video_path.name}): {_last_ue}")
 
         # One record for the reliability layer: one job per platform, so a
         # Facebook success stays a success when Instagram fails. Never raises.
