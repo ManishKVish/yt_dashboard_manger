@@ -57,7 +57,7 @@ LOGO_PATH = CHANNEL_DIR / "logo.png"
 FONTS_DIR = SCRATCH / "fonts"
 BG_DIR = BASE / "assets" / "gta6_news_bg"
 
-VOICE = "en-US-ChristopherNeural"
+VOICE = "en-US-AndrewMultilingualNeural"
 RATE = "+20%"
 GAP_SECONDS = 0.12
 W, H, FPS = 1080, 1920, 30
@@ -138,11 +138,11 @@ def cover_crop(path: Path) -> Image.Image:
     return im.crop((left, top, left + W, top + H))
 
 
-def draw_brand(img: Image.Image, kicker: str) -> Image.Image:
+def draw_brand(img: Image.Image, kicker: str, topic_title: str = "") -> Image.Image:
     draw = ImageDraw.Draw(img, "RGBA")
 
     # Top brand bar
-    draw.rectangle([0, 0, W, 150], fill=(0, 0, 0, 150))
+    draw.rectangle([0, 0, W, 150], fill=(0, 0, 0, 165))
     draw.line([(0, 150), (W, 150)], fill=NEON_PINK + (200,), width=4)
     draw.text((48, 34), "GTA 6 CENTRAL", font=font("BebasNeue-Regular.ttf", 76), fill=YELLOW)
     f_tag = font("Montserrat.ttf", 34)
@@ -151,6 +151,18 @@ def draw_brand(img: Image.Image, kicker: str) -> Image.Image:
         [W - 48 - tag_w - 40, 48, W - 48, 112], radius=14, fill=NEON_PINK + (255,)
     )
     draw.text((W - 48 - tag_w - 20, 62), kicker, font=f_tag, fill=(255, 255, 255))
+
+    # Clear on-screen topic pill telling viewers what the video is about
+    if topic_title:
+        clean_t = topic_title.replace("#Shorts", "").replace("#shorts", "").strip()
+        if len(clean_t) > 44:
+            clean_t = clean_t[:41].rstrip() + "..."
+        f_top = font("Montserrat.ttf", 34)
+        tw = draw.textlength(clean_t, font=f_top)
+        bx0 = max(32, (W - tw - 56) // 2)
+        bx1 = min(W - 32, bx0 + tw + 56)
+        draw.rounded_rectangle([bx0, 168, bx1, 232], radius=16, fill=(10, 14, 24, 210), outline=NEON_CYAN + (220,), width=3)
+        draw.text((W // 2, 200), clean_t, font=f_top, fill=(255, 255, 255), anchor="mm")
 
     # Bottom brand furniture, above the caption band
     draw.rectangle([0, H - 210, W, H], fill=(0, 0, 0, 175))
@@ -253,8 +265,27 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 # --------------------------------------------------------------------------- #
 
 def synthesize(text: str, out_mp3: Path) -> None:
-    comm = edge_tts.Communicate(text, voice=VOICE, rate="+14%", pitch="+3Hz")
-    asyncio.run(comm.save(str(out_mp3)))
+    import time
+    voices = [
+        VOICE,
+        VOICE,
+        "en-US-AndrewNeural",
+        "en-US-BrianMultilingualNeural",
+        "en-US-GuyNeural",
+        "en-US-ChristopherNeural",
+    ]
+    last_err = None
+    for attempt, voice in enumerate(voices):
+        try:
+            comm = edge_tts.Communicate(text, voice=voice, rate="+8%")
+            asyncio.run(comm.save(str(out_mp3)))
+            if out_mp3.exists() and out_mp3.stat().st_size > 100:
+                time.sleep(1.2)
+                return
+        except Exception as e:
+            last_err = e
+        time.sleep(2.0 * (attempt + 1))
+    raise RuntimeError(f"TTS failed after retries: {last_err}")
 
 
 def mix_bgm(narration: Path, bgm: Path, out_aac: Path, level: float = 0.11) -> Path:
@@ -321,10 +352,10 @@ def build_narration(item: dict, work: Path, bgm: Path = None) -> tuple:
 # render
 # --------------------------------------------------------------------------- #
 
-def build_brand_overlay(out_png: Path, kicker: str) -> Path:
+def build_brand_overlay(out_png: Path, kicker: str, topic_title: str = "") -> Path:
     """Transparent 1080x1920 GTA 6 logo + top/bottom brand bars for live B-roll overlay."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    img = draw_brand(img, kicker)
+    img = draw_brand(img, kicker, topic_title)
     img.save(out_png)
     return out_png
 
@@ -368,7 +399,7 @@ def render_item(item: dict, bgm: Path = None) -> Path:
     frames = max(1, int(math.ceil(total * FPS)))
 
     if broll is not None:
-        overlay_png = build_brand_overlay(work / "brand_overlay.png", kicker)
+        overlay_png = build_brand_overlay(work / "brand_overlay.png", kicker, item.get("title", ""))
         log(f"[*] {slug}: rendering {total:.1f}s over B-roll {broll.name}")
         fc = (
             f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
