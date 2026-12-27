@@ -644,7 +644,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # Pre-upload media validation (general gate for every channel/platform)
         try:
             from reliability import media as _rel_media, gate as _rel_gate
-            _m_ok, _m_problems = _rel_media.validate(video_path)
+            _m_res = _rel_media.validate(video_path)
+            _m_ok = bool(_m_res.get("ok")) if isinstance(_m_res, dict) else bool(_m_res[0])
+            _m_problems = (_m_res.get("problems") or []) if isinstance(_m_res, dict) else (_m_res[1] or [])
             if not _m_ok:
                 _err_str = "INVALID_MEDIA: " + "; ".join(_m_problems or ["corrupt or unreadable media"])
                 for _p, _on in (platforms or {}).items():
