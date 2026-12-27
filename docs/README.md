@@ -9,3 +9,4 @@
 | 5 | [05_RUST_ACCELERATION_AND_ANIMATION.md](05_RUST_ACCELERATION_AND_ANIMATION.md) | `puzzle_accel` PyO3/Rayon extension, `rust_tinytunes_anim`, parity tests |
 | 6 | [06_FREEBUFF_MANAGER_WORKER.md](06_FREEBUFF_MANAGER_WORKER.md) | Global Manager–Worker workflow (`freebuff_bridge/` + global rule/skill) |
 | 7 | [07_TROUBLESHOOTING_AND_RUNBOOK.md](07_TROUBLESHOOTING_AND_RUNBOOK.md) | Exact fixes for common failures (`403`, `400`, `429`, `invalid_grant`, hub) |
+| 8 | [08_GTA6_CONTENT_STYLE.md](08_GTA6_CONTENT_STYLE.md) | GTA 6 clips, neon logo, real/energetic audio, 18–28s pacing standard |

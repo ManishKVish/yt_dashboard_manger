@@ -253,7 +253,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 # --------------------------------------------------------------------------- #
 
 def synthesize(text: str, out_mp3: Path) -> None:
-    comm = edge_tts.Communicate(text, voice=VOICE, rate=RATE)
+    comm = edge_tts.Communicate(text, voice=VOICE, rate="+14%", pitch="+3Hz")
     asyncio.run(comm.save(str(out_mp3)))
 
 
@@ -321,6 +321,25 @@ def build_narration(item: dict, work: Path, bgm: Path = None) -> tuple:
 # render
 # --------------------------------------------------------------------------- #
 
+def build_brand_overlay(out_png: Path, kicker: str) -> Path:
+    """Transparent 1080x1920 GTA 6 logo + top/bottom brand bars for live B-roll overlay."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    img = draw_brand(img, kicker)
+    img.save(out_png)
+    return out_png
+
+
+def _pick_broll(item: dict) -> Path | None:
+    if item.get("broll") and Path(item["broll"]).exists():
+        return Path(item["broll"])
+    clips_dir = BASE_DIR / "assets" / "gta6_clips"
+    if clips_dir.exists():
+        clips = sorted(clips_dir.glob("*.mp4"))
+        if clips:
+            return clips[abs(hash(item.get("slug", ""))) % len(clips)]
+    return None
+
+
 def render_item(item: dict, bgm: Path = None) -> Path:
     slug = item["slug"]
     work = TEMP_DIR / slug
@@ -332,8 +351,7 @@ def render_item(item: dict, bgm: Path = None) -> Path:
     beats, audio, total = build_narration(item, work, bgm)
 
     kicker = item.get("kicker", "NEWS")
-    art = BG_DIR / item["image"] if item.get("image") else None
-    bg = build_background(work / "bg.png", kicker, art)
+    broll = _pick_broll(item)
     ass = build_ass(beats, work / "captions.ass")
 
     # libass resolves font names through fontconfig, which does not know about our
@@ -349,25 +367,49 @@ def render_item(item: dict, bgm: Path = None) -> Path:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     frames = max(1, int(math.ceil(total * FPS)))
 
-    vf = (
-        f"scale={int(W * 1.15)}:{int(H * 1.15)},"
-        f"zoompan=z='min(zoom+0.00035,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-        f":d=1:s={W}x{H}:fps={FPS},"
-        f"ass=captions.ass:fontsdir=fonts"
-    )
-    log(f"[*] {slug}: rendering {total:.1f}s")
-    run([
-        "ffmpeg", "-y",
-        "-loop", "1", "-framerate", str(FPS), "-i", bg.name,
-        "-i", audio.name,
-        "-vf", vf,
-        "-frames:v", str(frames),
-        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k",
-        "-t", f"{total:.3f}",
-        "-movflags", "+faststart",
-        str(master),
-    ], cwd=work)
+    if broll is not None:
+        overlay_png = build_brand_overlay(work / "brand_overlay.png", kicker)
+        log(f"[*] {slug}: rendering {total:.1f}s over B-roll {broll.name}")
+        fc = (
+            f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+            f"eq=brightness=-0.08:contrast=1.08[bgv];"
+            f"[bgv][1:v]overlay=0:0,ass=captions.ass:fontsdir=fonts[vout]"
+        )
+        run([
+            "ffmpeg", "-y",
+            "-stream_loop", "-1", "-i", str(broll),
+            "-i", overlay_png.name,
+            "-i", audio.name,
+            "-filter_complex", fc,
+            "-map", "[vout]", "-map", "2:a",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "192k",
+            "-t", f"{total:.3f}",
+            "-movflags", "+faststart",
+            str(master),
+        ], cwd=work)
+    else:
+        art = BG_DIR / item["image"] if item.get("image") else None
+        bg = build_background(work / "bg.png", kicker, art)
+        vf = (
+            f"scale={int(W * 1.15)}:{int(H * 1.15)},"
+            f"zoompan=z='min(zoom+0.00035,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+            f":d=1:s={W}x{H}:fps={FPS},"
+            f"ass=captions.ass:fontsdir=fonts"
+        )
+        log(f"[*] {slug}: rendering {total:.1f}s (no B-roll clip in assets/gta6_clips/)")
+        run([
+            "ffmpeg", "-y",
+            "-loop", "1", "-framerate", str(FPS), "-i", bg.name,
+            "-i", audio.name,
+            "-vf", vf,
+            "-frames:v", str(frames),
+            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "192k",
+            "-t", f"{total:.3f}",
+            "-movflags", "+faststart",
+            str(master),
+        ], cwd=work)
 
     THUMB_DIR.mkdir(parents=True, exist_ok=True)
     thumb = THUMB_DIR / f"{slug}_thumb.jpg"
