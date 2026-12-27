@@ -14,8 +14,8 @@
 - **Enabled APIs:** YouTube Data API v3, YouTube Analytics API, YouTube Reporting API (`youtubereporting.googleapis.com`).
 - **Token files:** `channels/<ch>/token.json` (must contain `youtube.upload`, `youtube.readonly`, `yt-analytics.readonly`, `youtube.force-ssl`, plus `refresh_token`).
 - **Re-auth command:** `python reauth_youtube.py <channel>` (opens `http://localhost:8080/`).
-- **Important:** While OAuth Consent Screen is in `Testing`, Google expires refresh tokens every 7 days. Completing Branding + clicking **Publish app** makes them permanent.
-- **Custom Thumbnails (`403`):** Requires YouTube Studio **Intermediate features** (phone verification) per channel.
+- **Status:** **In production** (Branding + Privacy Policy configured on `github.com`, no more 7-day token expiry).
+- **Custom Thumbnails:** **Intermediate features** enabled on all 4 channels (`tinytunes`, `sharper_daily`, `gta6_central`, `mansi_wanders`).
 
 ## Meta (Facebook + Instagram)
 - **App:** `TinyTunesAuto` (ID `1738663900564643`)
