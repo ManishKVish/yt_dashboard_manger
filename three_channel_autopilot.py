@@ -613,7 +613,7 @@ def _run_daily_post_inner(slot: dict = None, force: bool = False):
     # that look like content problems. The run is not marked as done, so pasting a
     # fresh token and running again is safe.
     # Sweep any stale temp cover copies left behind by previous Windows handle locks
-    for _stale in (ROOT / "output").rglob("*_3plat_cover.mp4"):
+    for _stale in (Path(__file__).resolve().parent / "output").rglob("*_3plat_cover.mp4"):
         try:
             _stale.unlink(missing_ok=True)
         except Exception:
