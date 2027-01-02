@@ -39,7 +39,7 @@ def fetch_poster(wiki_title: str, slug: str, size=(96, 140)) -> Image.Image:
     if not cache_path.exists() and wiki_title:
         try:
             url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{wiki_title.replace(' ', '_')}"
-            hdr = {"User-Agent": "BoxOfficeShortsBot/1.0 (contact@example.com)"}
+            hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
             r = requests.get(url, headers=hdr, timeout=10)
             if r.status_code == 200:
                 data = r.json()
