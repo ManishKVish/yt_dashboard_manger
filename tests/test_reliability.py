@@ -489,6 +489,10 @@ class PreflightTest(Base):
         self.assertTrue(matrix["instagram_reel"]["blocks_publishing"])
         self.assertFalse(matrix["instagram_insights"]["blocks_publishing"])
 
+    def test_auth_required_can_retry_directly_to_uploading(self):
+        self.assertIn(C.UPLOADING, jobs.ALLOWED[C.AUTH_REQUIRED])
+        self.assertIn(C.UPLOADING, jobs.ALLOWED[C.PERMISSION_REQUIRED])
+
 
 if __name__ == "__main__":
     unittest.main()

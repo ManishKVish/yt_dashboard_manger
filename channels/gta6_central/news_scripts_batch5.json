@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "gta6_online_2_reset",
+    "kicker": "NEWS",
+    "title": "GTA 6 Online: Will Your GTA 5 Progress Transfer?",
+    "yt_title": "GTA 6 Online: Will Your GTA 5 Progress Transfer? 🎮 #Shorts",
+    "hook": "DOES YOUR GTA 5 MONEY TRANSFER?",
+    "description": "Can you carry your GTA 5 Online cash, cars, or level into GTA 6 Online? Here is what Rockstar has actually confirmed vs what players assume.\n\n#Shorts #GTA6 #GTA6Online #RockstarGames #GTA6News",
+    "tags": ["GTA 6", "GTA 6 Online", "GTA 5", "Rockstar Games", "GTA 6 News", "Shorts"],
+    "beats": [
+      {"say": "Can you bring your GTA five Online cash into GTA six?", "show": "GTA 5 CASH\nIN GTA 6?"},
+      {"say": "Short answer: almost certainly no, and here is why.", "show": "FRESH START\nLIKELY"},
+      {"say": "Every player starting with zero levels and zero glitches keeps the economy fair.", "show": "FAIR ECONOMY\nDAY ONE"},
+      {"say": "Rockstar has not announced any cross-game character transfer.", "show": "NO TRANSFER\nANNOUNCED"},
+      {"say": "What might carry over? Loyalty rewards like a jacket or bonus cash.", "show": "LOYALTY BONUSES\nPOSSIBLE"},
+      {"say": "Start fresh or keep your rank? Drop your vote and follow.", "show": "COMMENT BELOW\n& FOLLOW"}
+    ]
+  },
+  {
+    "slug": "gta6_map_size_vs_gta5",
+    "kicker": "FACT CHECK",
+    "title": "How Big Is GTA 6's Map Compared to GTA 5?",
+    "yt_title": "How Big Is GTA 6's Map Compared to GTA 5? 🗺️ #Shorts",
+    "hook": "HOW BIG IS LEONIDA?",
+    "description": "Leonida vs Los Santos: what trailer landmarks and mapping projects actually show about GTA 6's scale and interior density.\n\n#Shorts #GTA6 #GTA6Map #Leonida #RockstarGames",
+    "tags": ["GTA 6", "GTA 6 Map", "Leonida", "Vice City", "GTA 5", "Shorts"],
+    "beats": [
+      {"say": "Just how big is GTA six's Leonida map compared to GTA five?", "show": "LEONIDA VS\nLOS SANTOS"},
+      {"say": "Community mapping puts it roughly one point five to two times larger by land.", "show": "1.5X TO 2X\nLAND AREA"},
+      {"say": "But size is not the real upgrade. Density is.", "show": "DENSITY IS\nTHE UPGRADE"},
+      {"say": "Vice City, the Keys, swamps, and small towns all sit inside one map.", "show": "6+ DISTINCT\nREGIONS"},
+      {"say": "More enterable buildings means every block has something to do.", "show": "MORE ENTERABLE\nINTERIORS"},
+      {"say": "Which region are you driving to first? Comment and follow.", "show": "COMMENT FIRST\nSTOP & FOLLOW"}
+    ]
+  },
+  {
+    "slug": "gta6_60fps_console_reality",
+    "kicker": "TECH",
+    "title": "Can PS5 and Xbox Run GTA 6 at 60 FPS?",
+    "yt_title": "Can PS5 and Xbox Run GTA 6 at 60 FPS? ⚡ #Shorts",
+    "hook": "30 FPS OR 60 FPS?",
+    "description": "Why GTA 6's ray-traced lighting and dense crowds make 60 FPS on base PS5 and Series X a real technical challenge.\n\n#Shorts #GTA6 #PS5 #XboxSeriesX #60FPS #RockstarGames",
+    "tags": ["GTA 6", "GTA 6 60FPS", "PS5", "Xbox Series X", "PS5 Pro", "Shorts"],
+    "beats": [
+      {"say": "Will GTA six actually hit sixty frames per second on base consoles?", "show": "60 FPS ON\nBASE CONSOLES?"},
+      {"say": "Rockstar's trailers run at thirty FPS with heavy ray-traced lighting.", "show": "TRAILERS ARE\n30 FPS"},
+      {"say": "Dense traffic, AI crowds, and physics push the CPU hard.", "show": "CPU IS THE\nBOTTLENECK"},
+      {"say": "That is why analysts expect a locked thirty FPS quality mode first.", "show": "30 FPS\nQUALITY MODE"},
+      {"say": "PS5 Pro could offer a smoother performance option with upscaling.", "show": "PS5 PRO\nADVANTAGE"},
+      {"say": "Would you play at thirty FPS or wait for sixty? Follow for updates.", "show": "30 FPS OR WAIT?\nFOLLOW"}
+    ]
+  },
+  {
+    "slug": "gta6_lucia_jason_switch",
+    "kicker": "STORY",
+    "title": "How Lucia and Jason Change GTA 6's Story",
+    "yt_title": "How Lucia and Jason Change GTA 6's Story 🔥 #Shorts",
+    "hook": "TWO PROTAGONISTS!",
+    "description": "Why switching from three leads in GTA 5 to two partners in GTA 6 makes heists, trust, and character switching tighter.\n\n#Shorts #GTA6 #Lucia #Jason #RockstarGames",
+    "tags": ["GTA 6", "Lucia", "Jason", "GTA 6 Story", "Rockstar Games", "Shorts"],
+    "beats": [
+      {"say": "GTA five gave us three leads. GTA six narrows it down to two.", "show": "THREE LEADS\nDOWN TO TWO"},
+      {"say": "Lucia and Jason are partners in crime, not three separate lives.", "show": "PARTNERS IN\nCRIME"},
+      {"say": "That means tighter missions where both characters work the same heist.", "show": "TIGHTER\nHEIST CO-OP"},
+      {"say": "Every Rockstar trailer puts trust at the center of their story.", "show": "TRUST IS\nTHE THEME"},
+      {"say": "Fewer leads also gives each character deeper dialogue and stakes.", "show": "DEEPER\nCHARACTERS"},
+      {"say": "Who are you playing as first, Lucia or Jason? Follow for more.", "show": "LUCIA OR JASON?\nFOLLOW"}
+    ]
+  }
+]
