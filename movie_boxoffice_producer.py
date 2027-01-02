@@ -6,13 +6,20 @@ import subprocess
 import sys
 import time
 import wave
+from io import BytesIO
 from pathlib import Path
 import edge_tts
+import requests
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+from growth_optimizer import generate_high_ctr_thumbnail
+
 OUT_DIR = ROOT / "output" / "movies"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
+POSTER_CACHE = OUT_DIR / "_posters"
+POSTER_CACHE.mkdir(parents=True, exist_ok=True)
 FONTS_DIR = Path(r"C:\Windows\Fonts")
 
 W, H, FPS = 1080, 1920, 30
@@ -24,6 +31,42 @@ def get_font(name: str, size: int):
         if cand.exists():
             return ImageFont.truetype(str(cand), size)
     return ImageFont.load_default()
+
+
+def fetch_poster(wiki_title: str, slug: str, size=(96, 140)) -> Image.Image:
+    """Fetch official movie poster from Wikipedia REST API (cached locally) or render fallback."""
+    cache_path = POSTER_CACHE / f"{slug}.jpg"
+    if not cache_path.exists() and wiki_title:
+        try:
+            url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{wiki_title.replace(' ', '_')}"
+            hdr = {"User-Agent": "BoxOfficeShortsBot/1.0 (contact@example.com)"}
+            r = requests.get(url, headers=hdr, timeout=10)
+            if r.status_code == 200:
+                data = r.json()
+                img_url = (data.get("thumbnail") or {}).get("source") or (data.get("originalimage") or {}).get("source")
+                if img_url:
+                    ir = requests.get(img_url, headers=hdr, timeout=12)
+                    if ir.status_code == 200 and len(ir.content) > 1000:
+                        im = Image.open(BytesIO(ir.content)).convert("RGB")
+                        im.save(cache_path, "JPEG", quality=92)
+        except Exception as e:
+            print(f"  [poster] {wiki_title} fetch note: {e}")
+
+    if cache_path.exists():
+        im = Image.open(cache_path).convert("RGB")
+        im = im.resize(size, Image.Resampling.LANCZOS)
+    else:
+        im = Image.new("RGB", size, (30, 41, 59))
+        d = ImageDraw.Draw(im)
+        d.rectangle([2, 2, size[0] - 3, size[1] - 3], outline=(255, 210, 60), width=2)
+        d.text((size[0] // 2, size[1] // 2), "FILM", font=get_font("segoeuib.ttf", 22), fill=(255, 210, 60), anchor="mm")
+
+    # Rounded corners mask
+    mask = Image.new("L", size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], radius=10, fill=255)
+    out = Image.new("RGBA", size, (0, 0, 0, 0))
+    out.paste(im.convert("RGBA"), (0, 0), mask)
+    return out
 
 
 def synth_tts(text: str, out_mp3: Path) -> float:
@@ -45,17 +88,39 @@ def synth_tts(text: str, out_mp3: Path) -> float:
     raise RuntimeError(f"TTS failed: {last_err}")
 
 
-def gen_cinema_bgm(wav_path: Path, duration: float):
+def gen_cinema_bgm(wav_path: Path, duration: float, beat_times: list[float]):
+    """Rhythmic cinematic pulse + bassline + transition hit SFX at each beat."""
     sr = 44100
     n = int(duration * sr)
     frames = bytearray()
-    freqs = [55.0, 82.41, 110.0, 164.81]
+    chords = [
+        (55.0, 110.0, 164.81, 220.0),   # Am
+        (43.65, 87.31, 130.81, 174.61), # F
+        (65.41, 130.81, 196.0, 261.63), # C
+        (49.0, 98.0, 146.83, 196.0),    # G
+    ]
+    beat_set = sorted(beat_times)
+    b_idx = 0
     for i in range(n):
         t = i / sr
-        pulse = 0.5 + 0.5 * math.sin(2 * math.pi * 1.8 * t)
-        val = sum(math.sin(2 * math.pi * f * t) for f in freqs) * 0.04 * (0.6 + 0.4 * pulse)
-        s = max(-32767, min(32767, int(val * 32767)))
-        frames += struct.pack("<h", s)
+        while b_idx + 1 < len(beat_set) and t >= beat_set[b_idx + 1]:
+            b_idx += 1
+        chord = chords[int(t // 2.0) % len(chords)]
+
+        # Rhythmic 120 BPM kick/pulse
+        beat_pos = (t * 2.0) % 1.0
+        kick = math.exp(-beat_pos * 14.0) * math.sin(2 * math.pi * (95.0 - 55.0 * beat_pos) * beat_pos) * 0.22
+        pad = sum(math.sin(2 * math.pi * f * t) for f in chord) * 0.045 * (0.7 + 0.3 * math.sin(2 * math.pi * 2.0 * t))
+
+        # Subtle chime/impact at each narration beat start
+        dt = t - beat_set[b_idx] if beat_set else 9.9
+        sfx = 0.0
+        if 0.0 <= dt < 0.22:
+            sfx = math.exp(-dt * 18.0) * math.sin(2 * math.pi * 520.0 * dt) * 0.14
+
+        val = max(-0.95, min(0.95, kick + pad + sfx))
+        frames += struct.pack("<h", int(val * 32767))
+
     with wave.open(str(wav_path), "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
@@ -63,12 +128,18 @@ def gen_cinema_bgm(wav_path: Path, duration: float):
         wf.writeframes(frames)
 
 
-def render_movie_short(spec: dict) -> Path:
+def render_movie_short(spec: dict) -> tuple[Path, Path]:
     slug = spec["slug"]
     work = OUT_DIR / f"_work_{slug}"
     work.mkdir(parents=True, exist_ok=True)
 
-    # 1. Synthesize narration per beat
+    # 1. Fetch posters for all rows
+    posters = [
+        fetch_poster(r.get("wiki", ""), f"{slug}_{idx}")
+        for idx, r in enumerate(spec["rows"])
+    ]
+
+    # 2. Synthesize narration per beat
     beats = []
     cur = 0.0
     concat_inputs = []
@@ -79,7 +150,6 @@ def render_movie_short(spec: dict) -> Path:
         cur += dur + 0.12
         concat_inputs.append(mp3)
 
-    # Concatenate narration with 0.12s silence gaps + mix cinema BGM
     nar_wav = work / "narration.wav"
     cmd = ["ffmpeg", "-y"]
     flt = []
@@ -92,15 +162,15 @@ def render_movie_short(spec: dict) -> Path:
     subprocess.run(cmd, check=True)
 
     bgm_wav = work / "bgm.wav"
-    gen_cinema_bgm(bgm_wav, cur + 0.5)
+    gen_cinema_bgm(bgm_wav, cur + 0.5, [b["start"] for b in beats])
     mix_aac = work / "mix.aac"
     subprocess.run([
         "ffmpeg", "-y", "-i", str(nar_wav), "-i", str(bgm_wav),
-        "-filter_complex", "[0:a]volume=1.0[v];[1:a]volume=0.35[b];[v][b]amix=inputs=2:duration=first[out]",
+        "-filter_complex", "[0:a]volume=1.05[v];[1:a]volume=0.48[b];[v][b]amix=inputs=2:duration=first[out]",
         "-map", "[out]", "-c:a", "aac", "-b:a", "192k", str(mix_aac), "-loglevel", "error"
     ], check=True)
 
-    # 2. Pre-build static background
+    # 3. Pre-build static background
     bg = Image.new("RGB", (W, H), (8, 12, 22))
     bd = ImageDraw.Draw(bg)
     for y in range(H):
@@ -111,13 +181,13 @@ def render_movie_short(spec: dict) -> Path:
         bd.line([(0, y), (W, y)], fill=(r, g, b))
 
     f_brand = get_font("impact.ttf", 48)
-    f_badge = get_font("segoeuib.ttf", 28)
+    f_badge = get_font("segoeuib.ttf", 26)
     f_title = get_font("segoeuib.ttf", 38)
-    f_sub = get_font("segoeuib.ttf", 34)
+    f_sub = get_font("segoeuib.ttf", 32)
     f_num = get_font("impact.ttf", 52)
-    f_verdict = get_font("impact.ttf", 64)
 
     out_mp4 = OUT_DIR / f"{slug}.mp4"
+    thumb_jpg = OUT_DIR / f"{slug}_cover.jpg"
     total_frames = int((cur + 0.3) * FPS)
     enc = subprocess.Popen([
         "ffmpeg", "-y",
@@ -143,49 +213,51 @@ def render_movie_short(spec: dict) -> Path:
         d.text((878, 72), spec["kicker"], font=f_badge, fill=(255, 255, 255), anchor="mm")
 
         # Topic headline
-        d.rounded_rectangle([54, 175, 1026, 305], radius=20, fill=(18, 26, 44), outline=(56, 189, 248), width=3)
-        d.text((540, 240), spec["headline"], font=f_title, fill=(255, 255, 255), anchor="mm")
+        d.rounded_rectangle([54, 175, 1026, 295], radius=20, fill=(18, 26, 44), outline=(56, 189, 248), width=3)
+        d.text((540, 235), spec["headline"], font=f_title, fill=(255, 255, 255), anchor="mm")
 
-        # Animated Bars
-        y0 = 360
-        row_h = 205 if len(rows) <= 5 else 175
+        # Animated Bars + Movie Posters
+        y0 = 340
+        row_h = 212 if len(rows) <= 5 else 180
         prog_global = min(1.0, t / max(4.0, cur * 0.72))
         for idx, r in enumerate(rows):
             ry = y0 + idx * row_h
-            # Row card
-            d.rounded_rectangle([54, ry, 1026, ry + row_h - 22], radius=18, fill=(16, 22, 38), outline=(45, 58, 86), width=2)
-            d.text((82, ry + 34), f"#{idx + 1}  {r['name']}", font=f_sub, fill=(255, 255, 255), anchor="lm")
-            d.text((998, ry + 34), r["verdict"], font=f_badge, fill=r.get("color", (34, 197, 94)), anchor="rm")
+            d.rounded_rectangle([54, ry, 1026, ry + row_h - 20], radius=18, fill=(16, 22, 38), outline=(45, 58, 86), width=2)
 
-            # Staggered animation per row
+            # Paste movie poster on left
+            px, py = 74, ry + ((row_h - 20 - 140) // 2)
+            frame.paste(posters[idx], (px, py), posters[idx])
+            d.rounded_rectangle([px - 2, py - 2, px + 97, py + 141], radius=11, outline=(255, 210, 60), width=2)
+
+            tx = 192
+            d.text((tx, ry + 34), f"#{idx + 1}  {r['name']}", font=f_sub, fill=(255, 255, 255), anchor="lm")
+            d.text((1002, ry + 34), r["verdict"], font=f_badge, fill=(34, 197, 94), anchor="rm")
+
             u = max(0.0, min(1.0, (prog_global - idx * 0.08) / 0.45))
             u = 1 - (1 - u) ** 3
 
-            # Budget bar (Amber)
-            bw = max(8, int(620 * (r["budget_m"] / max_val) * u))
-            d.rounded_rectangle([82, ry + 68, 82 + bw, ry + 96], radius=8, fill=(245, 158, 11))
-            d.text((96 + bw, ry + 82), f"Budget: ${r['budget_m']}M", font=f_badge, fill=(253, 224, 71), anchor="lm")
+            bw = max(8, int(520 * (r["budget_m"] / max_val) * u))
+            d.rounded_rectangle([tx, ry + 70, tx + bw, ry + 98], radius=8, fill=(245, 158, 11))
+            d.text((tx + bw + 12, ry + 84), f"Budget: ${r['budget_m']}M", font=f_badge, fill=(253, 224, 71), anchor="lm")
 
-            # Box Office bar (Emerald/Cyan)
-            gw = max(8, int(620 * (r["gross_m"] / max_val) * u))
-            d.rounded_rectangle([82, ry + 108, 82 + gw, ry + 142], radius=8, fill=(16, 185, 129))
+            gw = max(8, int(520 * (r["gross_m"] / max_val) * u))
+            d.rounded_rectangle([tx, ry + 112, tx + gw, ry + 146], radius=8, fill=(16, 185, 129))
             cur_g = r["gross_m"] * u
             lbl = f"${cur_g / 1000:.2f}B" if cur_g >= 1000 else f"${int(cur_g)}M"
-            d.text((96 + gw, ry + 125), f"Box Office: {lbl}", font=f_badge, fill=(110, 231, 183), anchor="lm")
+            d.text((tx + gw + 12, ry + 129), f"Box Office: {lbl}", font=f_badge, fill=(110, 231, 183), anchor="lm")
 
-        # Active beat caption pill
         active = next((b for b in beats if b["start"] <= t <= b["end"] + 0.12), beats[-1])
         d.rounded_rectangle([74, 1545, 1006, 1735], radius=24, fill=(10, 14, 24), outline=(255, 210, 60), width=3)
         d.text((540, 1640), active["show"], font=f_num, fill=(255, 255, 255), anchor="mm", align="center")
 
-        # Footer CTA
         d.text((540, 1815), spec["cta"], font=f_sub, fill=(56, 189, 248), anchor="mm")
         enc.stdin.write(frame.tobytes())
 
     enc.stdin.close()
     enc.wait()
-    print(f"✅ Rendered {out_mp4} ({cur:.1f}s, {out_mp4.stat().st_size/1e6:.1f} MB)", flush=True)
-    return out_mp4
+    generate_high_ctr_thumbnail(out_mp4, spec["kicker"], "mansi_wanders", thumb_jpg)
+    print(f"✅ Rendered {out_mp4.name} ({cur:.1f}s, {out_mp4.stat().st_size/1e6:.1f} MB) | {thumb_jpg.name}", flush=True)
+    return out_mp4, thumb_jpg
 
 
 SAMPLES = [
@@ -195,11 +267,11 @@ SAMPLES = [
         "headline": "2026 Highest-Grossing Movies (Budget vs Gross)",
         "cta": "WHICH ONE WAS YOUR FAVORITE? COMMENT!",
         "rows": [
-            {"name": "Spider-Man: Brand New Day", "budget_m": 225, "gross_m": 2540, "verdict": "11.3x MEGA HIT"},
-            {"name": "The Odyssey", "budget_m": 250, "gross_m": 1810, "verdict": "7.2x HIT"},
-            {"name": "Avengers: Doomsday", "budget_m": 400, "gross_m": 1710, "verdict": "4.3x HIT"},
-            {"name": "Toy Story 5", "budget_m": 200, "gross_m": 1150, "verdict": "5.8x HIT"},
-            {"name": "Michael", "budget_m": 150, "gross_m": 1030, "verdict": "6.9x HIT"},
+            {"name": "Spider-Man: Brand New Day", "wiki": "Spider-Man: Brand New Day", "budget_m": 225, "gross_m": 2540, "verdict": "11.3x MEGA HIT"},
+            {"name": "The Odyssey", "wiki": "The Odyssey (2026 film)", "budget_m": 250, "gross_m": 1810, "verdict": "7.2x HIT"},
+            {"name": "Avengers: Doomsday", "wiki": "Avengers: Doomsday", "budget_m": 400, "gross_m": 1710, "verdict": "4.3x HIT"},
+            {"name": "Toy Story 5", "wiki": "Toy Story 5", "budget_m": 200, "gross_m": 1150, "verdict": "5.8x HIT"},
+            {"name": "Michael", "wiki": "Michael (2026 film)", "budget_m": 150, "gross_m": 1030, "verdict": "6.9x HIT"},
         ],
         "beats": [
             {"say": "These five movies crushed the twenty twenty six worldwide box office.", "show": "TOP 5 MOVIES OF 2026"},
@@ -216,16 +288,16 @@ SAMPLES = [
         "headline": "December 2026 Box Office: Budget vs Earnings",
         "cta": "DID YOU WATCH DOOMSDAY YET? COMMENT!",
         "rows": [
-            {"name": "Avengers: Doomsday (Dec 18)", "budget_m": 400, "gross_m": 1710, "verdict": "4.3x BLOCKBUSTER"},
-            {"name": "Hunger Games: Sunrise", "budget_m": 115, "gross_m": 600, "verdict": "5.2x HIT"},
-            {"name": "King (Dec Global/India)", "budget_m": 75, "gross_m": 185, "verdict": "2.5x HIT"},
+            {"name": "Avengers: Doomsday (Dec 18)", "wiki": "Avengers: Doomsday", "budget_m": 400, "gross_m": 1710, "verdict": "4.3x BLOCKBUSTER"},
+            {"name": "Hunger Games: Sunrise", "wiki": "The Hunger Games: Sunrise on the Reaping (film)", "budget_m": 115, "gross_m": 600, "verdict": "5.2x HIT"},
+            {"name": "King (Dec Global/India)", "wiki": "King (2026 film)", "budget_m": 75, "gross_m": 185, "verdict": "2.5x HIT"},
         ],
         "beats": [
             {"say": "December twenty twenty six belonged to one massive holiday blockbuster.", "show": "DECEMBER 2026\nBOX OFFICE"},
             {"say": "Avengers Doomsday launched December eighteenth on an estimated four hundred million dollar budget.", "show": "BUDGET: ~$400M"},
             {"say": "It opened to three hundred sixty five million in the US alone and passed one point seven one billion worldwide.", "show": "EARNED: $1.71B+"},
             {"say": "Meanwhile Hunger Games Sunrise hit six hundred million on a one hundred fifteen million budget.", "show": "HUNGER GAMES: $600M+"},
-            {"say": "And King crossed eighteen hundred crore globally for a huge December run.", "show": "KING: ₹1500+ CRORE"},
+            {"say": "And King crossed fifteen hundred crore globally for a huge December run.", "show": "KING: RS. 1500+ CRORE"},
             {"say": "Which December hit surprised you most? Drop a comment and follow.", "show": "COMMENT & FOLLOW!"},
         ],
     },
